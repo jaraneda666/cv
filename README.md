@@ -293,7 +293,7 @@ Todas las certificaciones listadas a continuación cuentan con verificación ofi
 A continuación se detalla la documentación organizada en el repositorio para fácil acceso y consulta:
 
 ### 📄 Currículum Vitae (CV) Actualizado (Versión 2026)
-- 🇨🇱 **Español:** [CV Juan Carlos Araneda 2026 (PDF)](CV%20-%20JUAN%20CARLOS%20ARANEDA%2026.pdf)
+- 🇨🇱 **Español:** [CV Juan Carlos Araneda 2026 (PDF)](CV%20-%20JUAN%20CARLOS%20ARANEDA%2026.pdf) • [Versión Noviembre 2026 (PDF)](CV%20-%20JUAN%20CARLOS%20ARANEDA%20NOVIEMBRE%2026.pdf)
 - 🇬🇧 **English:** [CV Juan Carlos Araneda 2026 - English (PDF)](CV%20-%20JUAN%20CARLOS%20ARANEDA%2026_EN.pdf)
 
 ### 🎓 Carpeta de Certificados de Estudio
