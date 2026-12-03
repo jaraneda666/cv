@@ -53,3 +53,5 @@ promp cv.txt
 # Postulaciones privadas y guardrails locales (cv-tailor)
 output/
 facts.md
+bkp/facts_*.md
+bkp/gitignore_*.txt

@@ -14,7 +14,7 @@ max_pages: 3
 
 Profesional de Infraestructura TI y Ciberseguridad con más de 20 años de trayectoria administrando plataformas corporativas críticas, redes de alta disponibilidad y operaciones de seguridad ofensiva y defensiva. Experiencia directa en securitización de arquitecturas híbridas (Linux RHEL/Ubuntu/Debian, Windows Server, clústeres VMware ESXi, Proxmox VE y contenedores Docker), almacenamiento centralizado NAS Synology y redes empresariales (Cisco, Fortinet, Ubiquiti, OpenWrt).
 
-En ciberseguridad, ejecuto pruebas de penetración web (OWASP Top 10), ejercicios de Red Team, análisis y gestión de vulnerabilidades con Kali Linux, Burp Suite Pro, Nessus y Qualys (priorización CVSS 4.0 / CWE), y revisiones de código estático (SAST) con Prisma Cloud. Como Auditor Interno Certificado ISO/IEC 27001 (SGSI) por CertiProf y especialista en marcos de gobernanza y mitigación de riesgos de Inteligencia Artificial bajo ISO/IEC 42001 (AIMS), implemento auditorías de conformidad bajo directrices ISO 19011 y estándares CIS Benchmark y PCI DSS.
+En ciberseguridad, ejecuto pruebas de penetración web (OWASP Top 10), ejercicios de Red Team, análisis y gestión de vulnerabilidades con Kali Linux, Burp Suite Pro, Nessus y Qualys (priorización CVSS 4.0 / CWE), y revisiones de código estático (SAST) con Prisma Cloud. Como Auditor Interno Certificado ISO/IEC 27001 (SGSI) por CertiProf y con estudio técnico de marcos de gobernanza y mitigación de riesgos de Inteligencia Artificial bajo ISO/IEC 42001 (AIMS), implemento auditorías de conformidad bajo directrices ISO 19011 y estándares CIS Benchmark y PCI DSS.
 
 Especialista en securitización de plataformas SaaS/Cloud: Microsoft Intune (Device Compliance, Conditional Access, Autopilot), telemetría en Microsoft Defender XDR, Google Workspace y GCP, aplicando controles estrictos de Identity and Access Management (Least Privilege, autenticación MFA y RBAC).
 
@@ -67,26 +67,24 @@ VMware ESXi, Proxmox VE, Hyper-V, Docker, AWS (EC2, S3, Route 53), GCP, almacena
 ## FORMACIÓN ACADÉMICA
 
 - **Ingeniería en Ciberseguridad:** Instituto Profesional IACC | MARZO 2025 — Cursando (Certificado de Alumno Regular acreditado).
+- **Diplomado en Fundamentos de Ciberseguridad y Redes Inalámbricas:** Instituto Profesional IACC | 400 hrs | Aprobado DICIEMBRE 2025 (Cód. 65826578696810079481).
 - **Ingeniería en Informática:** Instituto Profesional INACAP | MARZO 2019 — DICIEMBRE 2020.
 - **Ingeniería en Telemática & Analista de Sistemas:** Instituto CIISA / DUOC UC | Formación profesional técnica cursada.
 
 ## ESPECIALIZACIÓN TÉCNICA
 
 - **Certified ISO 27001 Internal Auditor (I27001IA™) – CertiProf:** Credencial ID: JLRRLLDKFHF-WKCKWQZHC-YTYQWSDGSB | Noviembre 2026 – Noviembre 2029. Auditorías internas de SGSI bajo directrices ISO 19011, evaluación de controles del Anexo A (ISO/IEC 27002), análisis de riesgos y planes de tratamiento de no conformidades.
-- **Sistemas de Gestión de IA (ISO/IEC 42001:2023 - AIMS) – Especialización:** Arquitectura de Sistemas de Gestión de IA, gobernanza algorítmica, evaluación y mitigación de riesgos en ciclos de vida de modelos IA y controles de transparencia y seguridad.
-- **Google Cybersecurity Professional Certificate (Google / Coursera):** Acreditación oficial completa de 6 módulos: Foundations of Cybersecurity, Connect & Protect (Networks), Tools of the Trade (Linux & SQL), Assets, Threats and Vulnerabilities, Sound the Alarm (Detection & Response), Play It Safe (Manage Security Risks).
-- **Gobernanza, Riesgo y Cumplimiento Aplicado a la IA v.1:** Diplomados en Ciberseguridad (90 hrs, Septiembre 2026). Gestión integral de riesgos, gobernanza algorítmica y marcos de cumplimiento normativo.
-- **Estándares de Ciberseguridad, Privacidad e IA v.1:** Diplomados en Ciberseguridad (15 hrs CPEs, Calificación 6.9, Septiembre 2026).
-- **Fundamentos del Vibe Coding Seguro (FVCS-101):** 8.8 Academy / IA LATAM (Distinción de Excelencia - Nota 7.0, Agosto 2026). Buenas prácticas de desarrollo seguro asistido por IA.
-- **Fundamentos DPO (RGPD y Ley Nº 21.719 de Protección de Datos Personales):** 8.8 Academy (Abril 2026). Implementación práctica del marco regulatorio de datos personales.
-- **Hacking con Inteligencia Artificial (HKAI-105):** 8.8 Academy (30 hrs, Agosto 2026). Técnicas ofensivas y defensivas asistidas por IA.
-- **Introducción a la Ciberseguridad:** Cisco Networking Academy (Marzo 2025). Conceptos fundamentales de defensa y arquitectura de redes seguras.
-- **Técnicas de Ataque Ético (Ethical Hacking):** Global Solution Consultores S.A. / SENCE (16 hrs). Pruebas de penetración y explotación controlada.
-- **Participante Workshop Día 5: Red Team y Linux:** Diplomados en Ciberseguridad (2026).
-- **Fundamentos en Blue Team (Ciberinteligencia, Forense y Respuesta):** Diplomados en Ciberseguridad (2026).
-- **Técnicas de Adm. y Securitización de Servidores Linux:** IT Wall S.A. / SENCE (100 hrs). Hardening, auditoría y seguridad en entornos Linux.
-- **Técnicas de Programación en Java & Administración de Servidores:** IT Wall S.A. / SENCE (130 hrs). Desarrollo seguro y administración de servicios.
-- **Primer Ejercicio Nacional de Ciberseguridad:** Participación oficial acreditada (2026). Simulacro nacional de respuesta ante incidentes.
+- **Estudio Técnico / Marco de Gobernanza IA (ISO/IEC 42001:2023 - AIMS):** Estudio técnico de arquitectura de Sistemas de Gestión de IA, gobernanza algorítmica, evaluación y mitigación de riesgos en ciclos de vida de modelos IA y controles de transparencia y seguridad.
+- **Google Cybersecurity Professional Certificate (Google / Coursera):** Acreditación oficial de 6 módulos (Mayo 2026): Foundations, Manage Security Risks, Networks & Network Security, Linux & SQL, Assets/Threats/Vulnerabilities y Detection & Response.
+- **Bootcamp Analista SOC – Operación y Respuesta:** Comunidad DOJO / WoSEC Panamá (24 hrs, Octubre 2026). Fundamentos de monitoreo, análisis de alertas, triage y respuesta ante incidentes en entornos SOC.
+- **MOMOTOMBO CTF – NicaHackFest 2026:** NicaSecurity / WhoamiLabs (40 hrs, Noviembre 2026, ID NHF26-MOM-PAR-030). Participación en competencia técnica Capture The Flag de seguridad ofensiva y defensiva.
+- **Gobernanza, Riesgo y Cumplimiento Aplicado a la IA v.1 & Estándares de Privacidad e IA:** Diplomados en Ciberseguridad (90 hrs + 15 hrs CPEs, Nota 6.9, Septiembre 2026). Gestión integral de riesgos y marcos normativos de IA.
+- **II Congreso Académico IA LATAM 2026:** Comunidad IA LATAM / CICE-IA (15 hrs, 2 CPE, Noviembre 2026, ID OC-C16E834B). Tendencias académicas, seguridad y gobernanza aplicada en Inteligencia Artificial.
+- **Fundamentos del Vibe Coding Seguro (FVCS-101) & Hacking con IA (HKAI-105):** 8.8 Academy / IA LATAM (Agosto 2026; FVCS-101 Distinción Excelencia Nota 7.0; HKAI-105, 30 hrs). Desarrollo seguro y seguridad ofensiva/defensiva asistida por IA.
+- **Fundamentos DPO (RGPD y Ley Nº 21.719 de Protección de Datos Personales):** 8.8 Academy (Abril 2026). Implementación práctica del marco regulatorio de protección de datos personales.
+- **Blue Team, Red Team & Respuesta ante Incidentes:** Fundamentos en Blue Team (Junio 2026), Workshop Red Team y Linux (2026) — Diplomados en Ciberseguridad; Primer Ejercicio Nacional de Ciberseguridad (2026).
+- **Introducción a la Ciberseguridad & Ethical Hacking:** Cisco Networking Academy (Marzo 2025) y Técnicas de Ataque Ético — Global Solution Consultores S.A. / SENCE (16 hrs).
+- **Securitización de Servidores Linux, Java & Administración de Servidores:** IT Wall S.A. / SENCE (100 hrs Linux, 100 hrs Java, 30 hrs Administración de Servidores). Hardening, auditoría y desarrollo seguro.
 
 ## IDIOMAS
 

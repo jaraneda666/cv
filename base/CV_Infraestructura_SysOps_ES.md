@@ -67,6 +67,7 @@ PowerShell, Bash, Python, Ansible, Microsoft Intune (MDM/MAM, Autopilot, Conditi
 ## FORMACIÓN ACADÉMICA
 
 - **Ingeniería en Ciberseguridad:** Instituto Profesional IACC | MARZO 2025 — Cursando (Certificado de Alumno Regular acreditado).
+- **Diplomado en Fundamentos de Ciberseguridad y Redes Inalámbricas:** Instituto Profesional IACC | 400 hrs | Aprobado DICIEMBRE 2025 (Cód. 65826578696810079481).
 - **Ingeniería en Informática:** Instituto Profesional INACAP | MARZO 2019 — DICIEMBRE 2020.
 - **Ingeniería en Telemática:** Instituto CIISA | 2010 — 2011.
 - **Analista de Sistemas:** DUOC UC | Formación profesional técnica cursada.
@@ -76,12 +77,13 @@ PowerShell, Bash, Python, Ansible, Microsoft Intune (MDM/MAM, Autopilot, Conditi
 - **Técnicas de Adm. y Securitización de Servidores Linux:** IT Wall S.A. / SENCE (100 hrs). Administración avanzada, hardening, auditoría y operación segura en Linux.
 - **Administración de Servidores:** IT Wall S.A. / SENCE (30 hrs). Despliegue, mantenimiento y continuidad de servicios corporativos.
 - **Certified ISO 27001 Internal Auditor (I27001IA™) – CertiProf:** Credencial ID: JLRRLLDKFHF-WKCKWQZHC-YTYQWSDGSB | Noviembre 2026 – Noviembre 2029. Auditorías internas de SGSI bajo ISO 19011, controles Anexo A (ISO/IEC 27002) y tratamiento de riesgos.
-- **Fundamentos de Análisis de Redes v.1:** Diplomados en Ciberseguridad (15 hrs, Junio 2026). Diagnóstico de tráfico, protocolos y seguridad en redes corporativas.
-- **Introducción a la Ciberseguridad:** Cisco Networking Academy (Marzo 2025). Defensa perimetral y arquitectura de redes seguras.
+- **Bootcamp Analista SOC – Operación y Respuesta:** Comunidad DOJO / WoSEC Panamá (24 hrs, Octubre 2026). Monitoreo de seguridad, triage de alertas y respuesta operativa ante incidentes.
+- **MOMOTOMBO CTF – NicaHackFest 2026:** NicaSecurity / WhoamiLabs (40 hrs, Noviembre 2026, ID NHF26-MOM-PAR-030). Participación técnica en competencia Capture The Flag de seguridad ofensiva y defensiva.
+- **Fundamentos de Análisis de Redes v.1 & Ciberseguridad:** Diplomados en Ciberseguridad (15 hrs, Junio 2026) e Introducción a la Ciberseguridad — Cisco Networking Academy (Marzo 2025).
 - **Google Cybersecurity Professional Certificate (Google / Coursera):** Acreditación oficial de 6 módulos (Mayo 2026): Networks & Network Security, Linux & SQL, Assets/Threats/Vulnerabilities, Detection & Response, Security Risks y Foundations.
 - **Técnicas de Programación en Lenguaje Java:** IT Wall S.A. / SENCE (100 hrs). Desarrollo y mantenimiento de aplicaciones corporativas.
-- **Sistemas de Gestión de IA (ISO/IEC 42001:2023 - AIMS) & GRC en IA:** Especialización y Diplomado en Gobernanza, Riesgo y Cumplimiento Aplicado a la IA (90 hrs) y Estándares de Ciberseguridad, Privacidad e IA (15 hrs CPEs, Nota 6.9, Septiembre 2026).
-- **Fundamentos en Blue Team & Red Team / Ethical Hacking:** Blue Team (Ciberinteligencia, Forense y Respuesta, 2026), Workshop Red Team y Linux (2026), Técnicas de Ataque Ético SENCE (16 hrs) y Primer Ejercicio Nacional de Ciberseguridad (2026).
+- **Estudio Técnico / Marco de Gobernanza IA (ISO/IEC 42001:2023 - AIMS) & GRC en IA:** Estudio técnico del marco AIMS, Diplomado en Gobernanza, Riesgo y Cumplimiento Aplicado a la IA (90 hrs) y Estándares de Ciberseguridad, Privacidad e IA (15 hrs CPEs, Nota 6.9, Septiembre 2026).
+- **Blue Team, Red Team & Ethical Hacking:** Fundamentos en Blue Team (Junio 2026), Workshop Red Team y Linux (2026), Técnicas de Ataque Ético SENCE (16 hrs) y Primer Ejercicio Nacional de Ciberseguridad (2026).
 - **Fundamentos DPO (RGPD y Ley Nº 21.719) & Desarrollo Seguro IA:** 8.8 Academy (Abril–Agosto 2026), incluyendo Fundamentos del Vibe Coding Seguro FVCS-101 (Nota 7.0) y Hacking con IA HKAI-105 (30 hrs).
 
 ## IDIOMAS
