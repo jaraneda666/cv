@@ -69,8 +69,8 @@ PowerShell, Bash, Python, Ansible, Microsoft Intune (MDM/MAM, Autopilot, Conditi
 - **Ingeniería en Ciberseguridad:** Instituto Profesional IACC | MARZO 2025 — Cursando (Certificado de Alumno Regular acreditado).
 - **Diplomado en Fundamentos de Ciberseguridad y Redes Inalámbricas:** Instituto Profesional IACC | 400 hrs | Aprobado DICIEMBRE 2025 (Cód. 65826578696810079481).
 - **Ingeniería en Informática:** Instituto Profesional INACAP | MARZO 2019 — DICIEMBRE 2020.
-- **Ingeniería en Telemática:** Instituto CIISA | 2010 — 2011.
-- **Analista de Sistemas:** DUOC UC | Formación profesional técnica cursada.
+- **Ingeniería en Telemática:** Instituto CIISA | 2010 — 2011 (4 semestres cursados, congelado).
+- **Analista de Sistemas:** DUOC UC | Cursado, no titulado.
 
 ## ESPECIALIZACIÓN TÉCNICA Y CERTIFICACIONES
 

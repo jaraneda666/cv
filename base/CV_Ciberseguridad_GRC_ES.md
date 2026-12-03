@@ -69,7 +69,7 @@ VMware ESXi, Proxmox VE, Hyper-V, Docker, AWS (EC2, S3, Route 53), GCP, almacena
 - **Ingeniería en Ciberseguridad:** Instituto Profesional IACC | MARZO 2025 — Cursando (Certificado de Alumno Regular acreditado).
 - **Diplomado en Fundamentos de Ciberseguridad y Redes Inalámbricas:** Instituto Profesional IACC | 400 hrs | Aprobado DICIEMBRE 2025 (Cód. 65826578696810079481).
 - **Ingeniería en Informática:** Instituto Profesional INACAP | MARZO 2019 — DICIEMBRE 2020.
-- **Ingeniería en Telemática & Analista de Sistemas:** Instituto CIISA / DUOC UC | Formación profesional técnica cursada.
+- **Ingeniería en Telemática & Analista de Sistemas:** Instituto CIISA (4 semestres, congelado) / DUOC UC (cursado, no titulado).
 
 ## ESPECIALIZACIÓN TÉCNICA
 
