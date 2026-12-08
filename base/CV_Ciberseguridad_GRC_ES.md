@@ -2,7 +2,7 @@
 name: "JUAN CARLOS ARANEDA"
 subtitle: "ESPECIALISTA EN CIBERSEGURIDAD | AUDITOR INTERNO ISO 27001 | SYSOPS & REDES"
 contacts:
-  - "+56 9 98179 5313"
+  - "+56 9 8179 5313"
   - "jaraneda@gmail.com"
   - "linkedin.com/in/jcaranedam"
   - "https://github.com/jaraneda666"
@@ -23,8 +23,8 @@ Especialista en securitización de plataformas SaaS/Cloud: Microsoft Intune (Dev
 ### Administración de redes y sistemas:
 Gestión de infraestructuras corporativas, redes locales y remotas (LAN/WAN), servidores Linux (RHEL, Ubuntu, Debian) y Windows Server, túneles VPN (IPsec IKEv2, SSL-VPN), segmentación VLAN (802.1Q), Cisco, Fortinet (FortiGate), Ubiquiti UniFi, OpenWrt y protocolos (TCP/IP, DNS, DHCP).
 
-### Ciberseguridad & Cumplimiento:
-Auditoría interna SGSI (ISO/IEC 27001), Sistemas de Gestión de IA (ISO/IEC 42001), CIS Benchmark L1/L2, PCI DSS, OWASP Top 10, DPO (Ley 21.719 / RGPD). Web Pentesting, Red Team, SAST (Prisma Cloud), Kali Linux, Burp Suite, Nessus, Qualys, IAM (Least Privilege, RBAC, MFA).
+### Ciberseguridad, IA & Cumplimiento:
+Auditoría interna SGSI (ISO/IEC 27001), Sistemas de Gestión de IA (ISO/IEC 42001), CIS Benchmark L1/L2, PCI DSS, OWASP Top 10, DPO (Ley 21.719 / RGPD). Web Pentesting (Burp Suite Pro, Caido Proxy), Red Team, SAST (Prisma Cloud), Kali Linux, Nessus, Qualys, IAM (Least Privilege, RBAC, MFA), LLMs locales (Ollama, LM Studio), agentes IA (RAG, ReAct, MCP, n8n) y Red Teaming de LLMs.
 
 ### Virtualización, Cloud & DevOps:
 VMware ESXi, Proxmox VE, Hyper-V, Docker, AWS (EC2, S3, Route 53), GCP, almacenamiento NAS Synology (DRP, snapshots inmutables) y automatización con PowerShell, Bash, Python y Ansible.
@@ -66,7 +66,7 @@ VMware ESXi, Proxmox VE, Hyper-V, Docker, AWS (EC2, S3, Route 53), GCP, almacena
 
 ## FORMACIÓN ACADÉMICA
 
-- **Ingeniería en Ciberseguridad:** Instituto Profesional IACC | MARZO 2025 — Cursando (Certificado de Alumno Regular acreditado).
+- **Técnico en Ciberseguridad:** Instituto Profesional IACC | MARZO 2025 — En curso (Proyecto de Título; Certificado de Alumno Regular acreditado).
 - **Diplomado en Fundamentos de Ciberseguridad y Redes Inalámbricas:** Instituto Profesional IACC | 400 hrs | Aprobado DICIEMBRE 2025 (Cód. 65826578696810079481).
 - **Ingeniería en Informática:** Instituto Profesional INACAP | MARZO 2019 — DICIEMBRE 2020.
 - **Ingeniería en Telemática & Analista de Sistemas:** Instituto CIISA (4 semestres, congelado) / DUOC UC (cursado, no titulado).
@@ -83,6 +83,7 @@ VMware ESXi, Proxmox VE, Hyper-V, Docker, AWS (EC2, S3, Route 53), GCP, almacena
 - **Fundamentos del Vibe Coding Seguro (FVCS-101) & Hacking con IA (HKAI-105):** 8.8 Academy / IA LATAM (Agosto 2026; FVCS-101 Distinción Excelencia Nota 7.0; HKAI-105, 30 hrs). Desarrollo seguro y seguridad ofensiva/defensiva asistida por IA.
 - **Fundamentos DPO (RGPD y Ley Nº 21.719 de Protección de Datos Personales):** 8.8 Academy (Abril 2026). Implementación práctica del marco regulatorio de protección de datos personales.
 - **Blue Team, Red Team & Respuesta ante Incidentes:** Fundamentos en Blue Team (Junio 2026), Workshop Red Team y Linux (2026) — Diplomados en Ciberseguridad; Primer Ejercicio Nacional de Ciberseguridad (2026).
+- **Caido Proxy Web · Diploma de Aprobación & Congreso OT LATAM 4:** BugsCode (10 hrs, Nivel Gold, Noviembre 2026, ID OC-FA100C90) y OT Security LATAM (2 CPE, Septiembre 2026, ID OC-0914206A) en ciberseguridad web y entornos industriales OT/ICS.
 - **Introducción a la Ciberseguridad & Ethical Hacking:** Cisco Networking Academy (Marzo 2025) y Técnicas de Ataque Ético — Global Solution Consultores S.A. / SENCE (16 hrs).
 - **Securitización de Servidores Linux, Java & Administración de Servidores:** IT Wall S.A. / SENCE (100 hrs Linux, 100 hrs Java, 30 hrs Administración de Servidores). Hardening, auditoría y desarrollo seguro.
 

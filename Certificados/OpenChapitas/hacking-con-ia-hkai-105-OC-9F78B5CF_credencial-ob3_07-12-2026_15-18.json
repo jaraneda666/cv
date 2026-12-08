@@ -1,0 +1,175 @@
+{
+  "id": "https://openchapitas.org/credentials/9f78b5cf-72ec-4f39-9286-7cc3b618d063",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "proof": [
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-08-09T00:21:47Z",
+      "proofValue": "31I_v2EEg7Y6ZMCZsOkmZSnZ1cLr2FpPAxOnI5QH8Xb55mgy31qoKvXlMW9ddq_5kpfqmEmQLTtkceASmfsoDA",
+      "cryptosuite": "eddsa-jcs-2022",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-ed25519-v2"
+    },
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-08-09T00:21:47Z",
+      "proofValue": "UAqxLyalWz2p7PDvXBpelSwLNbyT3h-nAU-prX3emMR6HcHe9bOf17GS5avcNrD7bNAamPhfmIS3W-9L2e1x3LKvIzn2CCqUlxoZbVqfkVrqGKnTkbamdxegCvaBS8REOSmUy71eWcudjJm_huGWWXN2lvcWmob3ANJggZGWXDRUlXqK62l7Ve6XbxtjHBpUpsz4Pth0S6DBnTD2gQCmkcuz3MM1EK_EGFeAXP1SteAexKdYaISgP43Oqr3qvQOgv4LjURxHdwkbkksVHOmDlLPtnUGiiKtPmkoi_lKzVwtFlzq_SeAgUUfUcnnNoawHC69pfMBuNoefe7Ad5hatqAi7GqP2XXZtw---JYGmrRxEGbXSXHCuYc_l9_38kksAss4QDWjy_I5216jkqW7Al6xo0OA3BaXzfk31CPe6VDfkZEsZnArCVGuZdPYtW7rULi4V9SEbQ4KoCbw2OcbT65ca_6o6JweO48_osS3adLBhxfUGIdDwYxRqhtZnJBHVFfU_Rhg9ZsZeKP7RswmOloQsY0vbOCqcCWdcu_tmgetU0TVhkLgDtHA8ItKlkQguOcFIB2WQI3Fz7ZV2V2x2-vT_Zo1wkSnnbe9Sn1sWxyEOiBcvbFx736tKbmJDgQuGPhBY3VUuVxndmX8L0gfp44ckyx3JrkPDInyjAa4H-SKcQRXjK2fY8r97yy3KqLRgTqNnAcfHP1hgi0spPHeYyvW24MN9-Dahl_5CW4XRYgv520uLhU6oPBoD_tDaKiKIIzOa_k6DyjnbcHPaVtllTRXpDdOQlJCCfr-IKY3XGY_E8k00zGpmLZs5bTG0pMZxPsbju7J7n10jj782PF9WLoRgmZsFMStYLgtZQwD-y2XoPL9R8rjFNeQ46xHqI906ES7LveAKqRkrvnJ7Ue5XcjXpXtT-U6-msnngbEX3Wq4YWd5INWum1Zke4Y4MO-so5IA0Xv0PMquBEHTZ4Unsss1YvtBMpAWa1mEzJgGIFKRezhTV2kZ5rWDAM9HoKTBCwgkwgr-1YUyeSO-BYWmcJkbsItHCrRb7yrMbj3Ddw9gwnBkQbhLUhWtxc24DO3TwATmeKIOV_llY2zAngGHsGHjOy3MUfFEQjYt8GArx6rfZIP7X0mJ8ZLuybTzol16tszAvHvWC8hx_7dkx_UXPLtJwsQ2N02jk0ss7F6cGdHwFB_e9tgid9dLZJ9tPJ8VajZMHTzmBJQxTyJrI7m5gYJ7hqRf1KvaUxxXTiASN4kj3gX5FnF0fI5h4GNxMnkzwxxI_ED4tc9WRBTKqAmy7HFdFlaNPNzl9ees6lglv3WsX7CZKJ6cAB2lxdj-cIjB5gEPTnR5w57Pe92Yt9M6DGgU-dwsRgzT02BahVC39sTLbKt9Tzlq8s9HkGaeong3640KBl7GkdBIuyDBSW3lmxETWMHqe3mXIGbGWgGQz_1W0G4caxCvHITQtV-3P0BRp6jmnt_UIYK3L5nEoXOmggrmMUFZo-ns-woBIbfpeDEjTcOvDAywnBB1AtMWE_i3sPXGa6R5a7HJX3VNR5_QoKWAB4lspEjgi6s9PBqsk7b4u17tQADiB12lCD6WBRS3cfsIJvarFb0aSZuhtgkS6cVtgn4iIuUqJqrbmrtBEb3x7tejZoZxYCo01OKtImLUCwfuXtXsRWMjOZJyzVzk1hbILNn20BMQEzaNuDlkeGmi0RU2Kfkga-Z9Nhe9seBD4J6aLrdoJjEdvXVqoWnKTnHlobovS96U476QoSsf4cBnMEQpoiz9nosg2mgfvHYs0k2-3vk55u3DtOHLzyZZnTVdbxn3ZKSEGfhW0VHmezW1i7BZ7dq4W65IJsg1nEgqgazo3vuMdEPXjXMuRznAJfd4zgyC6ltDbkrJgTXiliCu9rZC_asGwpRueDikc3-PRo9n-dOuYYf7NYjjELwCZaW9igmjIbblbGZlTsE17Uc-B51kiEi8gpSiWe4fGx4CSGNgi_L0y4_Dms2rhyFPU_OCyNAv9w7eDEen_uIBkcpi2VY9ZEyC9iJlwmFFfquWAulW4MJsTERQzZ2IGq_M2fKXxJ_QIZkXJDPJ2e1LIVOT8Iz-PvI4lYc7P_NP1Dkv0mJ2SKiA3-Hd-Y6CvFbpsXj3Q_ez0-PiuivOomeF2SWEuUMrbWqcnCq2Iq5u1tRBeylPnode4zHXUxCwzU30fsWiaLlAlmKKi9gWT1pIFfoRtw0w3X9qMQhr-8Dn9q0pspMvwYkX-bzWwYXJrvbXmWyPV4a0TRdCbmgwvP7H1e8vHLmLC3tjSRcCPNyDjqdi8h94b8IuO9fznnOcESosT_fv9A2bTSCGKhuctfGlN9Y5BMoECL44Dimp4pOkRgzrp1K7Z9449Puvr7FotxRgGakegZqPLUEbGn2ZzonaY-ylGfFjxx3UexPTLG29YE_LqPyZ0y1kPWnAIZGrmOexAqekCfeDBcAKqQ37-qS-q2YyIRlUD54LG2CmWWfLCqpZ-jFvIfoNx5u3FALDS9ibU4IudBqvtsPFn9bj7Wy_z9ucTpViFq0NinVSgo4wISSXOTzKbRu5ZmovgSPTmVGXCz8Pc268l1ofEhmP6ibA5x4PoGEKCgJepmAC9UDjaKFnGzBnCsdZwMpagkjx2yNbCullzcyElLT9iiTDkaMV4yX_Ka24plcedTKnf2GAwo4mfMRG6dVW7lIdzqxR01Es0JxS9lGVQkce37p7O0TAVZHefvbPvvG51EsjhC85tCXwEFnc0lsigaewYDKbjSrF6UD97rK_h2c96KCMXdCEwVPpjStL5YFar6NJRjsWojk0f44kBebqrfpCD4Q08M-Y5h7ZlNGEFfee47GehvVb_7Xx6v2oOIWHJchj2GgA8PI1FGnJBmIqTRvh20VKChwCHsz29dRSg7B4jN6KR_vOjoPdldx4Dj4jqP9Ku0SG2js1hkUn_ooRXOh8oG1UbIeZz4xzq7d2ZpXKcs9CA-eHawQl6-Unez1Wtt5XW7FUDuOYC2dPldAlekrWlpRXogYcPDvsOdg3gClWnP6LJYCn75VAAfjW_aaRlRetkjV3ULKTqSQuppeITzYqJy6Av7SeNqnRzgsPnTBt8SWw101Fr-rgr7sOAps4e-R2AVtqfG54rDT6cVeKBC0mU_CJuVgLq0kq-7wxTRWChuXN1YL7HJh5Xi3xWBWQ0oLUJPDkuAdDso_AoZwj-685av-gLGbfzFUkhazRc3CGjapRwaN8cGB6U277X5nSIC9AdE_0FjCybWHcjhC28PD1OK9cbhFjO_wo-3wZofGWf0iSgaVF9oYIdDdoCNkwdO5ibmTBl5X8rILHE9yBx8yJIC-aRHM6URDPfZtvG_Mpi8t_GK_xD6P5dEwl7ZbSSYPpAA3PuANAIsz6KJPCmtM3qo1bF4I-QgH8bLXsj5KR2h2WRbKre2zNwKMtNZ5E0xGves6Eq-V2L9y2pY3A9OoZD2nI3MXl3lyqSgLmBBHp7JuF99Z3DljHEvorDdQdv1i51QYIo_hHD39eOsMAPzi-6oqpRe7uPkVAJhL_9jU2Au6I42he4vLZanQNFF3npWfjmlHdQXh0w0QbjdRm6GNXf5j38ArkNXbw-tIkSZbcvvoL-Dk-DrEZrqcOWSiJo-0nUynDHfRGPlM3NU_omWUS99nDNpopFPs0OTWCCTPHkBXi8-Oo3TGoyrQg5rnPX5rxdKor_CNrJ32LTdSuAo8c0Ip6NQTwxJODEHIuGMtKsANRT163iPwzaDGNF__0GxIu2LsnIun3NEPZ3WlnOngLYngV3vfoQaScyNV9ELX4dXWmg8wp_U0AMFQkpS1oGBTedngN4f4lSFRO4RySSomqpEZxUxheB-MF3RWIV4kLHvlbP_jl9Dol1qnlcNbsOWTx2odRAIBaa61xEuyVhtyZewQHgLaHOyzo_5ZC8pm6UYW36Pgk2qcd94IaI4dy74W1LoGRLYAK8jQw7E5MtpDomBAp58c7P4Fj0zORIY7lDrjEaNKb8_Lf89UZOuPr_GWYVkDJp1ORQ732lKJEIHLoMSBx_DaGO9TQkAm7lLE7rAyeJAjQkwgk7xc7ZPyDRoiKn06-SkpENyTF7VgfeWxaUQshNpUFlO6bX7WaJ2Uhx-vSPaA9wfKBWgbvyEm-hr-dGkwalq9hlZQi3Xe0Cw8Ml17mSxToI3F05t_OYvt-MCAbd6p0E_-wh68kod-9X-y04eti7_c5L6jyQfnfoDrUbeZ9P8sNqmj4Y9qjLbVyjNJSluQc8QeIT8kFV6zNnaEVxBgMxwumJ5eOe7RXJ9CJM5UkhLMrg9PbuoRALFMad3dyAWb4RRBRWgYeLoMLqS18DDRQWR3d5h5HM0OjxQJ-ktOv9ID1NU26t7hceb8Hm-wAAAAAAAAAAAAAAAAAABwkWHCMp",
+      "cryptosuite": "mldsa65-jcs-2025",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-mldsa"
+    }
+  ],
+  "issuer": {
+    "id": "did:web:openchapitas.org",
+    "url": "https://academy.8dot8.org",
+    "name": "8.8 Academy",
+    "type": [
+      "Profile"
+    ],
+    "image": "https://openchapitas.org/api/org/logo/12c87912-c682-4bb7-b586-41803a285282.png?v=1786138354"
+  },
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://openchapitas.org/contexts/oc-v1.json"
+  ],
+  "evidence": [
+    {
+      "name": "Resultado académico · HKAI-105 V1",
+      "type": [
+        "Evidence"
+      ],
+      "description": "Aprobó el curso profesional Hacking con Inteligencia Artificial (HKAI-105 · V1) de 8.8 Academy con nota final 6,7 en escala de 1,0 a 7,0, sobre un mínimo exigido de 4,0, y con asistencia aprobada. Programa de 30 horas académicas: 20 en vivo remoto más 10 de trabajos. La evaluación combinó cuestionario teórico, evaluación práctica, laboratorio de agentes de seguridad y proyecto final de curso. Aprobación registrada el 7 de febrero de 2026."
+    }
+  ],
+  "validFrom": "2026-08-08T16:41:20Z",
+  "credentialStatus": {
+    "id": "https://openchapitas.org/status/list-1#2428",
+    "type": "BitstringStatusListEntry",
+    "statusPurpose": "revocation",
+    "statusListIndex": "2428",
+    "statusListCredential": "https://openchapitas.org/status/list-1"
+  },
+  "credentialSubject": {
+    "id": "urn:uuid:48e371f9-b327-44d7-ae7f-5a579568759c",
+    "name": "Juan Carlos Araneda Morales",
+    "type": [
+      "AchievementSubject"
+    ],
+    "result": [
+      {
+        "type": [
+          "Result"
+        ],
+        "value": "6.7",
+        "resultDescription": "https://openchapitas.org/achievements/8DOT8-HKAI-105-V1-APROBACION#nota-final"
+      },
+      {
+        "type": [
+          "Result"
+        ],
+        "value": "Aprobada",
+        "resultDescription": "https://openchapitas.org/achievements/8DOT8-HKAI-105-V1-APROBACION#asistencia"
+      }
+    ],
+    "identifier": [
+      {
+        "salt": "6ae2ad75af67b62d",
+        "type": "IdentityObject",
+        "hashed": true,
+        "identityHash": "sha256$2a2943c2b6363458227ee52232fd0f81bb5878fe2c0b6f909a65f66f9dff9a7f",
+        "identityType": "emailAddress"
+      }
+    ],
+    "achievement": {
+      "id": "https://openchapitas.org/achievements/8DOT8-HKAI-105-V1-APROBACION",
+      "tag": [
+        "Hacking con IA",
+        "AI Red Teaming",
+        "OWASP LLM",
+        "MITRE ATLAS",
+        "Curso profesional",
+        "8.8 Academy"
+      ],
+      "name": "Hacking con Inteligencia Artificial · Certificado de Aprobación",
+      "tier": "gold",
+      "type": [
+        "Achievement"
+      ],
+      "image": {
+        "id": "https://openchapitas.org/badges/8dot8-hkai-v1-aprobacion.png",
+        "type": "Image"
+      },
+      "funding": "paid",
+      "criteria": {
+        "narrative": "Otorgada a quienes aprobaron el curso profesional Hacking con Inteligencia Artificial (HKAI-105 · V1) cumpliendo los requisitos académicos de 8.8 Academy: nota final igual o superior a 4.0 en escala chilena de 1.0 a 7.0, y asistencia sincrónica mínima del 75%. La evaluación combina cuestionario teórico, evaluación práctica, laboratorio de agentes de seguridad y proyecto final de curso."
+      },
+      "duration": "30 horas académicas · 20 en vivo remoto + 10 de trabajos",
+      "alignment": [
+        {
+          "targetName": "LLMs ofensivos",
+          "targetDescription": "Uso de modelos de lenguaje en operaciones de seguridad ofensiva."
+        },
+        {
+          "targetName": "Agentes autónomos",
+          "targetDescription": "Diseño y operación de agentes de IA aplicados a tareas de seguridad."
+        },
+        {
+          "targetName": "AI Red Teaming",
+          "targetFramework": "OWASP Top 10 for LLM Applications",
+          "targetDescription": "Evaluación adversarial de aplicaciones basadas en modelos de lenguaje."
+        },
+        {
+          "targetName": "Tácticas y técnicas contra sistemas de IA",
+          "targetFramework": "MITRE ATLAS",
+          "targetDescription": "Identificación de tácticas y técnicas adversarias sobre sistemas de aprendizaje automático."
+        },
+        {
+          "targetName": "Defensa de sistemas de IA",
+          "targetDescription": "Controles y mitigaciones para proteger aplicaciones y modelos de inteligencia artificial."
+        }
+      ],
+      "description": "Acredita la aprobación del curso profesional Hacking con Inteligencia Artificial (HKAI-105 · V1) de 8.8 Academy, la academia nacida de 8DOT8, la conferencia de hacking más grande de Latinoamérica. El programa aborda el uso ofensivo de modelos de lenguaje, agentes autónomos y AI Red Teaming sobre los marcos OWASP Top 10 for LLM Applications y MITRE ATLAS, junto con la defensa de sistemas basados en inteligencia artificial. Quien recibe esta credencial completó las evaluaciones teóricas, el laboratorio práctico de agentes de seguridad y el proyecto final del curso.",
+      "signatories": [
+        {
+          "name": "Mg. Ing. Sebastián Vargas",
+          "title": "Director Académico · 8.8 Academy"
+        },
+        {
+          "name": "Mg. Ing. Manuel Carvajal",
+          "title": "Coordinador Académico · 8.8 Academy"
+        }
+      ],
+      "achievementType": "Certificate",
+      "creditsAvailable": 30,
+      "resultDescription": [
+        {
+          "id": "https://openchapitas.org/achievements/8DOT8-HKAI-105-V1-APROBACION#nota-final",
+          "name": "Nota final",
+          "type": [
+            "ResultDescription"
+          ],
+          "valueMax": "7.0",
+          "valueMin": "1.0",
+          "resultType": "Result",
+          "requiredValue": "4.0"
+        },
+        {
+          "id": "https://openchapitas.org/achievements/8DOT8-HKAI-105-V1-APROBACION#asistencia",
+          "name": "Asistencia",
+          "type": [
+            "ResultDescription"
+          ],
+          "resultType": "Status",
+          "allowedValue": [
+            "Aprobada",
+            "No aprobada"
+          ]
+        }
+      ]
+    }
+  }
+}

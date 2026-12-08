@@ -1,0 +1,109 @@
+{
+  "id": "https://openchapitas.org/credentials/0914206a-8c9c-4908-8291-afe9246510e9",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "proof": [
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-09-14T22:31:22Z",
+      "proofValue": "of--2oQMo0_72hzqRrYrg7irr0oCYFXYg2pkGjJ_Y6f1H6bBo9QA2kRV_OhoTt8F4GkoNE3ujx7GZHTA5d16Cg",
+      "cryptosuite": "eddsa-jcs-2022",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-ed25519-v2"
+    },
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-09-14T22:31:22Z",
+      "proofValue": "K-CkwgMDKiQdTVgUWkVPmppRHJ1E4CIsR43E9jJZ7p1WhBj1ZSy6DAuTouC6ZO4lwj3TmS3vKmmmmqGmBeb8op1xqHxiYZ6xcmZUp2Jky6OuERugcpQ5Cai0Zv6Ql9eTS2XX0VgEZA5QiMs6GqIls93Uv42CKuYALcIr4FYd79cT0uswVwSkIaKwiod3hk0eqE6KF2kMd5pocXQ4Vj9kJ61wTYYDNd-t7U56ELD44jjCgyGiRJYw5DLsmukkxO_yxTx1G9MOAkCKcvBP9FWttzdizBU62ADiiQ-DwIvE_fWoIGRPGGMenQgGKiSkvbBCkTA7DecwkpxZ0f3T4acUi-EUkx6xtX2OLhkg9MfDEkENatT5h2E3ZGCivE0SaD9p9O0U7xdGy9BNUPN0ObutlqEDytzkpYWtHLhHCt8-fG2AyPYU_hC7pAz6Lt9x-xs1nNiTpvCjzHi_0SlyTPrz0Pin_PKqA_caEjBbDFiT4E_zS04UynPTdbBUOVoE4YVUeJCBzx-JXaUgCHooYG_AQmKwrWOtnm-riYGwB0yHWQAuMzQx1COIpwqa16X_ixkm1AcfHkZTEM1jmnAWcJzdwdu0tajjhMCyJucfsCPNELA9yQ7vtjW8akZgIERykYBSFAC6LfXefnzSuDnXCbYHmjQfxxB3oEAGMuqTE5SJPUFx_OCNtl9hVLvx9JojLgAo3z74M8Qvc1595W0WXTbEm5RHm8HXUhAVVdQ9Uy6GZeWCwC3G1QZnWugCp3xRCBxouoncJx4pZ-O_gkN38lsQmxQhWEGT2IHWI4cg2XJXdQ8ALcB5XYqpiEdC9DNuMg1jHoNm9_uDI2odyQ_FEiXZoZFPu2iLiORENHlHwC5KftTSKwNcoLliUU7BELTek39S5-funcsnDNNNHVho5kZcmQBtNK40z5IY_clluMnk8BVp7C3D1iRZBCxOd-osYmxsRe9LR_zKZKYQn1LDKsgMhWxwRIdBbDD7wyQn4fNDycH4t-BVjvYcABFHJiU4fm20H7zKJkaZ4JXcfjGL8mZ1LscZPav0FuFP4KzKcZ19U081VqXhNEF20sQb0qnT9N5sdFVQC0uNs1MGP10EaFqglM1NGLUuTGf4A-WpwhubfOMj9ByLJWP3RLpj7g0CNdp7jZNl-gcRvqZDMLoqgcA6pWsWmFWIN9gePNPi2Au_u1sVZ8DZrEfLBWySeQaDGIp4sPnw0nU9ZwOsbdjDN0yqDFRGj10V-c3ZerKS38yih_553GRZbZOAXwtql_cuZ4vyBmShPN2sNXJfPxqiAeKMzBoIpuG3reGH3BaHRpZtRdMAWrmQKeJ3yZT1SbCyH_sH0N44s28tR8GDGX_l5itQsM2cc2eickiIPy81TbQnrckv-t9AfoM9f_tnlx1P8UEpG2g08vIX-t9XMpB_0GqmUTFyxWYyz2FXQuZhhdDbsZ8bT-wRW8Qc55GBXtvrXM6HRht5OkeA6EUODYgaJpir99oJgtPAJK1QE3LXMsSg8Kwc5__VumE6fy8nFyXM1OZ_yq7E2HX5OuEeS-9y5mQBoMT5xHlUVvTTuIit9iGbXmL7s_HrNZ_Tv5UurFZpZALZeyu4OeTa_VKf-nBjxXRDjuqpZkz4tNXTZtqnKdfGKRL3juVXWmPofuY2FyfahAmRWmAWg-hle9YE4dBRHLeA1yNrw85yQmxPx3XgFq3T7GWOC9JftYN4p45T1jJOmeNXBwyusDMCXIzmCzYl8LBIKsEhuBHk94xaKm3Had6Tk3_5GOq1VW3h3KFd4O513GwI35J5HEd6IJOJC7xc-rnF-EYRgRPMNA5mNdxvlOwuz1p5e7u6kbhp_KUnDtLP0vZrdc0iGYtuaeA2bPtaK2oDM7bPggw79CkI0nUvGvmaZ-OzharwLAQhjv-vmzcMwsd0DQv1Sfpm2IACM2un_zVTdXq1e8AN5pv3uIkXbhuqUMnCcKuAuUlNB4F9zZjttA2YIl24kBtZHE8A2uSJVF-Mn4UwRcrg9VaOTYhfoTtDDVxB7KTkjFAEqCnrVHiMTmyZ7m8N43nKQfsJ2zcZeddPlJO2MdHpO9qISSVI_fa8d_YVEE2gBy5-j0cYgLz8BZHePQWDhkHD9_gZptjVTiKM2KNE63aDJPdQQdC7XZftMUyE_cQqlFZX1B2wRmKtPW0vZEjN-Sgl5YXOp2kp1ZDB4GYUId4SCOSnfNUuNbPzzyxr27MJ6084ZWIZpDieLBELh8mWIYxGRaExASDehyMiGJmEZnkxGpF_bF6C-xm_eZ3ztUEEAQ_kSlkFVKgAooi2dVWn7IvSihJVD2FmQ7Iy94R6hYiikyCsslVrPXDzEXjKp5HEsNkXB8ybI52_Mh7PoktcK4CmLqLZb5eKk9Sa4da8yFybYvbhhZq_hpRmfhtLCM-sb6diAJowAnbnDTbwWrdgdC4QMcoedGycaOwIpAxRSi45hS3kcSlpsGQeM55e9_mnUUIoWKOYhY10DN5dsSHRCiCvxBx0a-ZdyfEtgMMkZFr_JK0BerHF3qyPhTRp0w6_90G9jNXU789KA0PW7CJcimfXr5HcHa9H4pFEgF6ppRYDrw8HvjNURooOLyxcC502YrQzGXBLMoySmP3u6GOD_xtiasRsE_M8ZP_9BL6O7oBKDNgoQiwPj70D60uTKeXLHYmeZ0UZgYNFiEPKuYR-rPGAt2CAjBQMl2fzhSgw-VNJ-ki3iRGNFb0lqJn1CV8xEagr7OYOyAnRan8hhDUCLVlZDJjtZm9LxWgPNiEcCtd8Nzh-g5uSMWYozbUrbuP6Tk_5d7wKv3j09wDfGPci5Ry3OsOKLanCTHvDs3xeNPzw3BnjaCB0qMiCS-yvnMETndDwl4tMZWK_qqfgKNWvDRJ2A9OWsPJj68Jvzotf3fXTagUy4aYhjulAxj5AbI5yBgRSJZifjpmqDGqndCAMv1bK7jSdYCA3mHjM8b4Xy9VFzaDp2LDnPPl7jCq1xFCt8ZYCbUZYDNRnyBfJkdrYKq6p9naaa2CCH_TZRvH1p07HzNJm0IPfeRc6IOAQ39ZCBY4efo62xBF7VtM9MCFoHwtrPAdrKZPKPOvjgOxO9hw8dl8K6bT06leXDYgRVWI1c9PiWny6A69X5tQHkeEGLgoiv1_93hUuGMrK3JXPgM9ie9p1jV9vB6EKhzGJySr70A1u5RyskZGfKa8llnztHU_Qba67FQcxIbbSdcGbEIsZQbjSRfEX4KO3wyRSnJSzfhtmVfFME6KA_7_m0zru0xY4B9Mqjxiu6zU_l45pfbYK1xoHa97koUojq0hkMW5PWAftT3onkry1DBW5jyafbkW3pNWGKPY9KV-khDJx4-GKHYm2G8mrGpGExSXDPN3qsP4WOoKpa2eF3jmIGo243T0rR6d9_uzMyXaKA7GmkfdRkUEvZL4XHkhE4mqo-qgkvIBDfiYT0JT6uHkh6W7zB1Fq_yNZeVRBneoe1t-ZAr241yidnD6ZVBgtbUdj9buf2qIQPmH8JO2W6TXRweR48W_szYp0uRW5J2BzqqL1u5zwNFKJ3cGbeMJFpQPU92LjiCeDx08wdT5jh4rFr3Q3Xv3wzEaYa8C_X_skjkwaSttTNxr7kTG1Hmj5XNgdCg9oLvk0DYJxYZH9p2UxDfmCd61MnSG6fRbwUAPc945tBCKEEzqP5LJqJwpP52GSnxjLO_gGJ2V7Ek4I9addq8sL6Y9qDi0N7UowXUGohAK52uJ6W96yUlO1yLJ0HOnCste5_rEBo9eGELX43l31tov12I39fnmKrQqoIzH1BPfBuofoZn7T4KGvJUbe5BtG7XSi3HurzduP6TP_tPPqCA5JIbkGMm21-xLjZAQz82phIwzggnuvqaBuqPqbLi18E34A2bN77XTrh5P9y-R4Kvu3zaGO16NAWyBkOAXbghrMaaZKGZfkmSQDODC9NbcQ5FP5NnFj7LgjbpPV_peaqx30sssaYp-5lLPMuoPebfCnBDZyBhZPQqlAn568z0KEyvR8qmYZkhJFO9IJcQdpi3bP8xOtPZcv5bspOFeKL0ZyaovuUur0yOXKg9-Xjmr1WxCvKec92Brp8mZcJ2NpbXt_i_RDY-7GyuSRANE0MmdHw2JYpoCBmj3gdJjc_RNhdYvGxfV65SCC7l5wh1Mw6nxwu15tYx0JUa7-1e9P6AgZVaSkKyq7BcEaKkGsyHQja5Iyw6jY24ogeCeAUhD2IYbuLyLP0c-gI7YGhNisMh12QUK64vkP3aLv2JTIyFCpMBOilJDDXvagCkqNAb5lbeLwhzT4PlIH_0E2Mdxyfr4CNxpFzkYk8IxBxr7BheVTYWZ9lqi39DVcYHSwxMzpFxpDY4b6FiU4WovK0m2ElJ6ivcXOz_H9BFVeAAAAAAAAAAAAAAAACBAWHSgr",
+      "cryptosuite": "mldsa65-jcs-2025",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-mldsa"
+    }
+  ],
+  "issuer": {
+    "id": "did:web:openchapitas.org",
+    "url": "https://otsecuritylatam.org",
+    "name": "OT Security LATAM",
+    "type": [
+      "Profile"
+    ],
+    "image": "https://openchapitas.org/api/org/logo/9ae9f496-0f40-41c1-ad7f-88a816cc3ad1.png?v=1786141637"
+  },
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://openchapitas.org/contexts/oc-v1.json"
+  ],
+  "validFrom": "2026-09-14T22:31:22Z",
+  "credentialStatus": {
+    "id": "https://openchapitas.org/status/list-1#3059",
+    "type": "BitstringStatusListEntry",
+    "statusPurpose": "revocation",
+    "statusListIndex": "3059",
+    "statusListCredential": "https://openchapitas.org/status/list-1"
+  },
+  "credentialSubject": {
+    "id": "urn:uuid:e11d4030-7ab2-415c-84a2-daca498d9f83",
+    "name": "Juan Carlos Araneda Morales",
+    "type": [
+      "AchievementSubject"
+    ],
+    "identifier": [
+      {
+        "salt": "be188d451ac5c46d",
+        "type": "IdentityObject",
+        "hashed": true,
+        "identityHash": "sha256$cb4229ff6969021ed9fdf1cdd368afbca069ac8d3ebf7a27522e5cfbec3ce53e",
+        "identityType": "emailAddress"
+      }
+    ],
+    "achievement": {
+      "id": "https://openchapitas.org/achievements/OTLATAM-CONGRESO-ASISTENTE",
+      "tag": [
+        "Congreso",
+        "OT Security",
+        "Ciberseguridad industrial",
+        "LATAM",
+        "2026"
+      ],
+      "name": "Congreso OT LATAM 4 · Asistencia",
+      "tier": "silver",
+      "image": {
+        "id": "https://openchapitas.org/badges/otlatam-congreso-4-asistencia.png",
+        "type": "Image"
+      },
+      "funding": "free",
+      "criteria": {
+        "narrative": "Otorgada por OT Security LATAM a quienes asistieron al Congreso OT LATAM 4, según el registro de asistencia del evento."
+      },
+      "duration": "11 de septiembre de 2026 · 10:00 hrs (Chile) · 100% online con transmisión en vivo",
+      "alignment": [
+        {
+          "targetUrl": "https://www.otsecuritylatam.org/evento",
+          "targetName": "Tecnología",
+          "targetFramework": "Congreso OT LATAM 4",
+          "targetDescription": "Tecnologías, estándares y mejores prácticas de ciberseguridad industrial."
+        },
+        {
+          "targetUrl": "https://www.otsecuritylatam.org/evento",
+          "targetName": "Procesos",
+          "targetFramework": "Congreso OT LATAM 4",
+          "targetDescription": "Casos reales: experiencias y lecciones aplicables a la operación."
+        },
+        {
+          "targetUrl": "https://www.otsecuritylatam.org/evento",
+          "targetName": "Personas",
+          "targetFramework": "Congreso OT LATAM 4",
+          "targetDescription": "Comunidad y networking entre profesionales de toda Latinoamérica."
+        }
+      ],
+      "tierLabel": "Asistencia · 2 CPE",
+      "description": "Acredita la asistencia al Congreso OT LATAM 4 · Ciberseguridad Industrial, organizado por OT Security LATAM y celebrado el 11 de septiembre de 2026 en formato 100% online con transmisión en vivo. El congreso reúne a profesionales de ciberseguridad de tecnología operacional de toda Latinoamérica en torno a tres ejes —tecnología, procesos y personas— con casos reales, tendencias y marcos de referencia del sector.",
+      "signatories": [],
+      "achievementType": "Badge",
+      "creditsAvailable": 2
+    }
+  }
+}

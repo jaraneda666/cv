@@ -1,0 +1,105 @@
+{
+  "id": "https://openchapitas.org/credentials/c16e834b-7b78-4583-bf3b-4f6f10a13026",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "proof": [
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-11-09T23:29:11Z",
+      "proofValue": "T1a8omQf6EbE_ZMDB_jgHgXg60gdO3Ev8E-4WtgwIsHGShGOhyb0lO1eBww0NlTMrbFP9NZe7RjY_yOQE11WBw",
+      "cryptosuite": "eddsa-jcs-2022",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-ed25519-v2"
+    },
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-11-09T23:29:11Z",
+      "proofValue": "vM55GKeIzp_Ez30QF-UWzADqLdT8bkkp_xyLgQCv-hJabZucVnTCsRyJhge0FTCdICUmpVnVWXILEWZ4qXqj7pux4yws0JCTYHaYFhGNHWsR3k-der6coOLnB1i1ii52S936IbKmbI7xlfH1ZmmCP_1QIqN5rlHVSJ-u2PtsNjRaDPgKl7CzxzbBzfd2t8qZnI1t_XjijotHBxXwtO7EZLhajN--MlGDGOcwUE6y48212-syT_TblqlmNVgrC1q5FxC-XQ0yP3BW8hbNORTvoXTMjeGv2fLVmJHy367A4zXHtdhz5NGrpotuLH8IFoGYzEHFAngbf1ZKYQNmnr8TLVjGhDQ5YYrj-C7PwRtF4pBtoZteT15f8T14zanUAzDQ7g2j1k3pZL4fZ6FxhafVAutKakh2tSyXpxdAmZ7vlc2TkB4ll3VJrzZG0cKwt1WniuWI1wDFy7t8XduqLcmGjTaFfC6hyfD2xslgIID-1Uv94t-6bC9QNviUo8JE8pguS36hjGVQZfhRD5Bls_PL7HxP4srryoGleHJTSUTRVJZGYYHhBBUSP7aaiiwMkXO2_nnyxSvoMJbH1Vl6PLRfTcCvr94NapwtlEiK442shviqGBDZAbU13UOUZtaygsIKFhA0YhukghONMEnT9CpJw9PJN7a-fhABuVBKqzR3HFv3rhkC2FwHZjoSHtEC31REz-jpaNDRH8ZAyQ1g_3PKRexN6-km-Z6FKLykFaLT6R6QZtFB8MGSOXTE-_-iA7lBZMnw8migR-wZqdYrM_C_gkigqnZGRfkDMzLWs1Sm_GB_yOI_j1eCZ7pTkeCZmj2YdbVj8nc0VCajzLPvndI-D772yhTDOuDUKAmV42yA5H-B1MTKovO1mGZy_xfJvPt4N3WI_-0JEFBdUmRsbX7CEsSQHGePW6uyK6zaXjN3g94ci9vOduZAe19HF_LLoS2efuy2YlAnYa4yfX6i016sQ2Qh2NFA5HwaEoiUtG4MthZBiEMAt8ZGg_JhmBgFkeinrHS-J4h_5882gxdQaWlIvTbx4s3OKNebQtXZV6DvKDwXk7wPWFIWoB6_aqvDMFXYkqz_87CVWNQ21zVUSzA3eHJQqU1MK4len7CCW8oPHMP62P5ZCJOTHNebi6Dpv9_7qsk14Yitcec4aIWbRLc_TCyWqQl-r3mBEB43EML5A-1kvFyckQtvOLqvClc4gA6UlNf11D9qy763m6hBCW6N1HpDRrpjLu4PPtKGIfuD-wj3xA2QpusEJLxWlzat1DiwC_BH7kkY3aUfIjOKOMMC6RUT7mcz-s9ghoUPZdN_iSIjBTle8Aj3-XtH_g4TC5aBcCdEhHJPnp90yAgXprPsfgmnNbEeMg0rLJ3kvZ1_lH7hpVdEeMsQQ34009OUFJJy5rmS235PbAH6PP-GTz4tVlGWxWYcizciJYjmpdbKotSl5EYB2aBvZK2O-NUFDWPGICSoKEJ5z9g7i8sC90tVstb4SZ4MoKpsWgZwClo9-Q8X8nFC6JjUePFmhPGvzExcymTV629AyIzuK3O0jN8eQMt1aJEapTINibDryW0BUdUUGVA9U_OeayTOlKztbBs7yk04Bh_cj1AVbFSaack-Muyr1J0mikCZGjEb5MDDCvl1toTk23tC2baLQIhZJLSwRcvMw7fwYP64TSuieg3eKrYueOgn7bQJW0dCesfktoYpm9nW2FLBiPg6F83Tx4Uu5UCrcX4cQtsVg_opDlpCxDbBJJrNIsn9OWDLm9BZi8WFXaoe2-mkCKRG7HQSEH33luxvxo7Qf-xIvSeH9tOtg-CMNFfIMwwtrAmNEveve2Rk7ms2E373iItQWYI-2yAyrVFLzuoTw8REMGfvt4ODO6vJnLQQtJUUk4PNGcpyyUrEzh3qtRL94BbJQ98wvQMgpTyiSimeD0mpOfINxAc8Qf7gDlzGbyRcB3B4IBj1a6WCzPwTTQPMW3MsOFMAvkbgdQkb1VIh9Mpg_0VCM-ux83PiuU9_R5gAlKjDe0StK0quF4gnNhrp17Cp-igYbo4QUhktHqVPp2e76XMd_svZrREHGGiX8biGWpRUPo-n71Xh9PBlAruZ6ISw52GVcedarWTi-kw-jeqecttJANTkbWGWAstoFjQ2Ma_rzNu_w57LpFmIxQgyJbXOqigMpmxHYUB28i65qxf3upy1SKIsQcDuStHWvSoVrgtDPVhRyVkxxfLw-4XzwRz1eShSYDS_eixewYUQnra0wKpMU7vyHuvFaMSdpiAPf_hc8BHXQKXVq16Gz8ZN4hfGVj2F7C4sq82ETth9cPqY3iofQW4CP46tBleTbdsDpneoB9jqYZ0AFdz8apN52Y0XvRBKimOzNpQvghJ5KmR9qKxEJnsi-Yzy5_RrmgdzdSmrB7flYHGbwaTQeunDCsQ1QjpMYR9E8nAOyXuQjFLcPIhGXwwT5CTkaSjUMjcU9XIZqg2UmH0yBMoXLQyM5P9mKR5HBR1tDEYITvUapX1iEGQVZcQ677fcCNZy7inENfDp0NyXt3e3gZXlZQpcunzPUw6XRHlu0ghCqUEe3ItEuBGgSKWcrQIB4EXbLIztxRqfsBE4dnJirESlv8slZTtEUpGk7FIl0XF0y24pQPx79NkBB9F7CYkdD8Mdx-E0lDONLMrzqi-vmkyetXDtctUizJvc5j1wI7CMin3Z-zOG0mqap9wvUHH14ke0xvxM8mCvMMzUZdZFAK2OaKK1vYvDMDxJj27NGd3g6ARV99kHK1lUuN4M374FnYkXPNPuWkCePJTY4GSIao_y9yA7qtIMPakNKGx6Qin_xm9aD_qmX_HPv3gnjlDZhLbzFXdhuVDyxQ2j9SG2_q_Lxz5fC0Knls9p8S2FOmf33RGOs8CwITGT0bNGkyRCk1iWHweQWgH3NFtLapj-B2-iHWE9tANy7f2qCp6V3litCG1dtcGs2xepp-kVUoqQ_gezLDhbck8EIp7BiCpzZQo269WN6mI2joddmJi7wLsQ1T74IRbLAJmUEmfqDwf94wiyT8ctjnTD9YJpL5uB9WxsvhIvnsz8xpwR8QAuB5A_CJ-K9fa0RZO-ShA1tLPKzJuSNf_PCumtee117c9wbvlVWsUFZ9HVqas63CrLCxSGyb1Zj9D7CVprQRYYFdeuC3UKVKY_4OD36NZVFrdNXKoQeMGW-uXbsvIkGkpZPyaocFL5-rWi34x51MssicIfee2w7vskDz_DqDSctRYnzICus3_aklK6CVJZzzoRH4HOBxpHZUfrv5B77_jbc8YLaHXv8dgC2wrypCVkuwr-s4yeWvfafSha08_K5dX8AROIt1bGEFIWtYxEB6W0JD1NA6n7WGkMk52lcWn6l5rEVVv9eQJYks6ivR1LgLUq4sRqN9XTBwb2X9fOo2SEP1KdvYzaa7EiEpBtBPYD4QNThUWIK5rnEckAwuwnkx-DMdVmfksl_ztwEObYp3TJOFUk4RE04-8NXOn-0WZu1CONc82VGzrRCxsYNjAl56lI2re-TBF-1Ycc5I2nRZnHzbw5_DrpMyHQA9Awt7ncFFTy9o6bPxBjr5INhAihxX8gQGdtn80aPCw2AR2vs2Qx-MxPNfZQBoID3nO7qkKvB3W1xWTXNQJ1XgLqIgAdwOZrt9Qg8uZq1_mnBxvgAgx-I1vsRZ6_4EslW-f1h0fVDHDK4aEyJcupudmXrpzlx8EayJWMyR6e5DIFpMwUYp1PbOXKk6OhmuYrDiO_a8sa_TVJclRnhJF1LwkSP0xZvSOmXohxpq8YRS61go-ST3JCM0Yjo9s8bEjyS2TnicKZXsSf36EhgRugw1j1O9uIfESq9zeAC3ulx9NbVjfdyZb0RSEFhuxwpUezjqzx67xMIJAWuVoh4G8FNkfeGKa9JZboerYYa4c7nfCoHMxVRsk-r9K6-1ENcpntokeRzZ4bWU826XBdswQzEwDfljkMdymJjdagpP1yyZm7QjDEjH0wigHm-WkzOQ2KisrcyAwWVvVDZxMDefIJLtid4AlcViWBj-c_gs0FbvdgAIvilwjYcOMstAcgnejIDDDldvcFzv45DswI3FuLyC1LJ7IXrGioh2QmkDyhqXpxS0ESRRnb3BfPiUCNGKgBIeij4VWGnvdfbNjJRKn7qr7O8_uPh_lHu-n2KgOuTBaj677dA40xqPktWkBK6WJG4DTwLQxC5NpOaeG6bIdYnKGBQEwLJguA071HAcJkHKXUH1LsTOeE5lWXGn5nJxFXrRYt3UwsFqVMduCabYhB_ipbVnZWzzARHo46QaDe45mEL5LAW1IOhVSztGSsR176QlJmsQjCTU1Cd4-UtNTv8QIPEBESZXix6n63uOjy3d5cztgLHD1Iwv4AAAAAAAAAAAAAAAAAAAAAAAAAAAAACBEWGBsh",
+      "cryptosuite": "mldsa65-jcs-2025",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-mldsa"
+    }
+  ],
+  "issuer": {
+    "id": "did:web:openchapitas.org",
+    "url": "https://comunidadialatam.org",
+    "name": "Comunidad IA LATAM",
+    "type": [
+      "Profile"
+    ],
+    "image": "https://openchapitas.org/api/org/logo/63ac60ae-1f70-4b4a-8886-f1e8007f907b.png?v=1783730234"
+  },
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://openchapitas.org/contexts/oc-v1.json"
+  ],
+  "evidence": [
+    {
+      "name": "Participación de 15 horas validada por la organización",
+      "type": [
+        "Evidence"
+      ],
+      "narrative": "La organización confirmó que las personas de la lista del II Congreso Académico IA LATAM completaron las 15 horas requeridas para recibir 2 CPE."
+    }
+  ],
+  "validFrom": "2026-11-09T23:29:11Z",
+  "credentialStatus": {
+    "id": "https://openchapitas.org/status/list-1#3878",
+    "type": "BitstringStatusListEntry",
+    "statusPurpose": "revocation",
+    "statusListIndex": "3878",
+    "statusListCredential": "https://openchapitas.org/status/list-1"
+  },
+  "credentialSubject": {
+    "id": "urn:uuid:43c7a2d0-6096-4569-af66-717b13cab7e9",
+    "name": "Juan Carlos Araneda Morales",
+    "type": [
+      "AchievementSubject"
+    ],
+    "identifier": [
+      {
+        "salt": "ccffb9d319cf68b0",
+        "type": "IdentityObject",
+        "hashed": true,
+        "identityHash": "sha256$c8f5385c91b150951f9a888a8fe61eeec4aaa820aefaec85632f4a51f2ed413d",
+        "identityType": "emailAddress"
+      }
+    ],
+    "achievement": {
+      "id": "https://openchapitas.org/achievements/IALATAM-CONG-II-2026-PARTICIPANTE",
+      "tag": [
+        "II Congreso",
+        "IA LATAM",
+        "Asistente",
+        "2 CPE",
+        "15 horas"
+      ],
+      "name": "Asistente · II Congreso Académico IA LATAM 2026 · 2 CPE",
+      "image": {
+        "id": "https://openchapitas.org/badges/congreso-ialatam-ii-2026-asistente-2cpe.png",
+        "type": "Image"
+      },
+      "funding": "free",
+      "criteria": {
+        "narrative": "Haber completado 15 horas de participación como asistente en el II Congreso Académico IA LATAM, con la asistencia validada por la organización. Se otorgan 2 CPE por esta actividad. El registro o la invitación por sí solos no acreditan las horas de participación."
+      },
+      "duration": "15 horas de congreso · 2 CPE · 5 y 6 de noviembre de 2026 · Online",
+      "description": "Reconoce la participación como asistente en el II Congreso Académico IA LATAM, realizado online los días 5 y 6 de noviembre de 2026. Comunidad IA LATAM otorga 2 CPE por completar 15 horas de participación validadas por la organización.",
+      "signatories": [
+        {
+          "name": "Dr. Sebastián Vargas",
+          "title": "Presidente"
+        },
+        {
+          "name": "Tamara Lopez",
+          "title": "Vicepresidente"
+        }
+      ],
+      "achievementType": "Certificate",
+      "creditsAvailable": 2
+    }
+  }
+}

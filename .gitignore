@@ -55,3 +55,4 @@ output/
 facts.md
 bkp/facts_*.md
 bkp/gitignore_*.txt
+bkp/certificados_*/

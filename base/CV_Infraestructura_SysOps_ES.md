@@ -2,7 +2,7 @@
 name: "JUAN CARLOS ARANEDA"
 subtitle: "SYSOPS & SYSADMIN SENIOR | INFRAESTRUCTURA TI & REDES | AUDITOR INTERNO ISO 27001"
 contacts:
-  - "+56 9 98179 5313"
+  - "+56 9 8179 5313"
   - "jaraneda@gmail.com"
   - "linkedin.com/in/jcaranedam"
   - "https://github.com/jaraneda666"
@@ -26,8 +26,8 @@ Linux (RHEL, Ubuntu, Debian), Windows Server (2012–2022), Active Directory (AD
 ### Redes & Seguridad Perimetral:
 Firewalls Fortinet (FortiGate), switches y routers Cisco, Ubiquiti UniFi, OpenWrt, segmentación VLAN (802.1Q), VPN corporativa (IPsec IKEv2, SSL-VPN), QoS, TCP/IP, DNS, DHCP, NAT, enrutamiento, inspección perimetral y monitoreo Nagios.
 
-### Automatización, Endpoint & Cumplimiento:
-PowerShell, Bash, Python, Ansible, Microsoft Intune (MDM/MAM, Autopilot, Conditional Access), Microsoft Defender XDR, ESET Protect Cloud, hardening CIS Benchmark / PCI DSS, Auditoría Interna ISO/IEC 27001 (CertiProf) y gestión de vulnerabilidades (Nessus, Qualys).
+### Automatización, IA, Endpoint & Cumplimiento:
+PowerShell, Bash, Python, Ansible, despliegue de LLMs locales (Ollama, LM Studio), automatización agéntica (n8n, MCP, RAG), Microsoft Intune (MDM/MAM, Autopilot, Conditional Access), Microsoft Defender XDR, ESET Protect Cloud, hardening CIS Benchmark / PCI DSS, Auditoría Interna ISO/IEC 27001 (CertiProf) y gestión de vulnerabilidades (Nessus, Qualys).
 
 ## EXPERIENCIA LABORAL
 
@@ -66,7 +66,7 @@ PowerShell, Bash, Python, Ansible, Microsoft Intune (MDM/MAM, Autopilot, Conditi
 
 ## FORMACIÓN ACADÉMICA
 
-- **Ingeniería en Ciberseguridad:** Instituto Profesional IACC | MARZO 2025 — Cursando (Certificado de Alumno Regular acreditado).
+- **Técnico en Ciberseguridad:** Instituto Profesional IACC | MARZO 2025 — En curso (Proyecto de Título; Certificado de Alumno Regular acreditado).
 - **Diplomado en Fundamentos de Ciberseguridad y Redes Inalámbricas:** Instituto Profesional IACC | 400 hrs | Aprobado DICIEMBRE 2025 (Cód. 65826578696810079481).
 - **Ingeniería en Informática:** Instituto Profesional INACAP | MARZO 2019 — DICIEMBRE 2020.
 - **Ingeniería en Telemática:** Instituto CIISA | 2010 — 2011 (4 semestres cursados, congelado).
@@ -84,7 +84,7 @@ PowerShell, Bash, Python, Ansible, Microsoft Intune (MDM/MAM, Autopilot, Conditi
 - **Técnicas de Programación en Lenguaje Java:** IT Wall S.A. / SENCE (100 hrs). Desarrollo y mantenimiento de aplicaciones corporativas.
 - **Estudio Técnico / Marco de Gobernanza IA (ISO/IEC 42001:2023 - AIMS) & GRC en IA:** Estudio técnico del marco AIMS, Diplomado en Gobernanza, Riesgo y Cumplimiento Aplicado a la IA (90 hrs) y Estándares de Ciberseguridad, Privacidad e IA (15 hrs CPEs, Nota 6.9, Septiembre 2026).
 - **Blue Team, Red Team & Ethical Hacking:** Fundamentos en Blue Team (Junio 2026), Workshop Red Team y Linux (2026), Técnicas de Ataque Ético SENCE (16 hrs) y Primer Ejercicio Nacional de Ciberseguridad (2026).
-- **Fundamentos DPO (RGPD y Ley Nº 21.719) & Desarrollo Seguro IA:** 8.8 Academy (Abril–Agosto 2026), incluyendo Fundamentos del Vibe Coding Seguro FVCS-101 (Nota 7.0) y Hacking con IA HKAI-105 (30 hrs).
+- **Fundamentos DPO, Seguridad Web & OT/ICS:** 8.8 Academy (DPO Ley 21.719, FVCS-101 Nota 7.0, HKAI-105 30 hrs), Caido Proxy Web — BugsCode (10 hrs, Nivel Gold, OC-FA100C90) y Congreso OT LATAM 4 — OT Security LATAM (2 CPE, OC-0914206A).
 
 ## IDIOMAS
 

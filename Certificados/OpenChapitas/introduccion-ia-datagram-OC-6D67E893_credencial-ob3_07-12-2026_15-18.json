@@ -1,0 +1,93 @@
+{
+  "id": "https://openchapitas.org/credentials/6d67e893-8731-401b-9d17-bd3d03780087",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "proof": [
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-11-11T20:17:13Z",
+      "proofValue": "7QBxkVcfPMcHaemIWjzgBGbd62aMiH_748WhNDpVdy5vfOLfBCxC5pSU91JruWFkVKxkrEKBz7oTyLHzgIetBg",
+      "cryptosuite": "eddsa-jcs-2022",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-ed25519-v2"
+    },
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-11-11T20:17:13Z",
+      "proofValue": "tIr5BR8r66SiViU6_SLTsZpllXWFVfZyr1kzgiBuUE1W-R3SVvjsJE2lPFzGa7dTbB1T8aqLLfThzGvoxcWO6X3G_SOoEZfJmBWkKNjBL3JM25y7pQnq_Ca-GFaaCQOvGkA_z18CRB0QOAb0DE9NkptiD2xvd1lEJXhGCVJFmimwj5hBt5icFBUSYdYjtwpRMxcleQyRNyh79W1AKRbw_MLlGFTZofdFXSjOoimXJBkKLNlyKfC3VkV9VQmOYaD5wio6hZI0962j3H24MJx_HWtSssq0h3O2kjvg2A2myoLvrFkHGckMqlm2hptKlUuOZD6qX3ziC513d3TYhNbmVOmOVDEyW61olPao86jyzYkoEUgS29UnqY8HYs83LZWmEMRC2McSF0cQABVbS9K-xSocyhiFjGTUGcOgkgXubZJTSAmfhCSER_2SHLQh7UIC13UMAg6ZDW6V1Od-V8Uc7D-Wu0YuVggPA_hHMJY6fASLnjxCxEKHNMQb31dWZ2b_HyXyzP0Yt8j1UouRpUkMqzqjC0cuyYMyMYgYFX72A4zRjloXPJeFL2ils1utj08-ua5Cn7EERJD8Z8GgAWhiTtqkjOl5e1v6AgsVxXjifXHh1VaEyqEV-kEuH-lh4GI1-ZX8tTJ0ItPwHNZw2AqvcC130aaUKNJtypf8rJL_owzh_O6A6MJz9tjJusXBS5VsxneKvmqB24B0RttKQF-RXatov7IvLgcR96at8c-mgf6u9KoZlsF7EDDp8Soco5JE4jQM_RfX-oqGmGrrrmztTlbqae1ZtriFoHg6U4PKN72akzHGq0uv05cBaRhMYoxZEZZT_FGP6yoSw8DZCVHz0A4MFxXtrhWWf4N0JUueHbxH0j8uNUm0AC71aqMUf54DyH-jgDyotrakd3_GswgNilAS-IWuLcVqzfA1NJwsaSzG4-HZBjWNfut-QuTYIDB9bEGmgtF_mtnx0JiFKcSYe83gElmO4Hp8PcooIYXAz126wIQROaHVY3M7ixH39uz8rxnFVXs_q7mVsbJgiKzXARQ6Lu8gtFmiG_EkZbT-ft2s7v769LhTGYJh6sq4tCI26MFjUnvJipzuZuL-gUpE0yB2QgAStyKOHk35G5Nlpgx_9JnQboaTSYbNc89YvoPZxw23vVfGnKRrK5jNFRqrbSUkKrVxe6CaWZf3lFjDs5HzZwAdWvo-vI0BoEqhOVgqB3tpn2KPBlGbqrT_Z_-YuxIx8BBWti5PzWWYUMRTIZQfFnagXrfvR4bws2vsBzPmNOeM3806llXNIjNWs8J1pZ72t5N9XLgQdeUBk7zx3Z907RJArKXUyp4GA-Xjo8Z43b0jRQRmCmJk-i6Co20F4r2XGfu4RaZlkUv8q9KT23lZgvmImc-xbWtKdGMpn3vT73t9QBvjL9g_yjQOwNo3NSpFcrgR_yyh8kqyL1vwUecyqKbqA2dgMX1uxZDXg7eK6UYP5rrMZRIgwlgOjvEoG6HDGBPWQ3mlODOteR6XgsWRF1LHcRFbJul8UuBUS7wvAvwgdu-owwkMeU_q9gv_r7x2_Im79pF-2oOpKqL04FxKq2l35CpY3O6BERwOhJzn9PWP43luX3MxkxBBZASwgoaZyvk--zJ7F0-AYWozsWR6g3BvRvoA7HAznB9sW2IvOzSYmIFyTEtOpFFdgA8l2HakxW0BEhMxhjD6dqXdkq1MYspVEF_TEnUoxI9FNEu6MFlHm9xFKcMbnpEH0hWdlZUl1Bo3NZxMnTV27BUB5JEfKnNA4NkvaPyxxQaG2ois-x4JdfcYniOLmsc21DJBysn6MxpGVFs5Mol5tVY7WC3w6qbok3HM3MG4AKVKnicxJpDLGfg8pEsjNCDDp9-QDfAt1pdZ616p_8GJvkdZmrHuLaOBv9KLsYBB7Pdt_JDNi15NLLfxHZBZrIzRIB7DyH3ngKC-1ghsq3zxoNprT4HYqKmHIz5_mE_SRX9bsZ52j8rowxThSyRXcua763Z9ItcqgYxLdk2TR0XuZLaZKzAnjjHSIBxJwkyRyzpPh1nW9NDU-3ZOMnj4G0QEtmkPuZqTvYLBvp5Q0_6MNY7RAV1G4ysaD08JBwZ6wPn_G8KoGai7vyR1uWNiRVDr_DdGuESsOBJUD4QY7Be4rR1G7kIWgLum7yTRmf9A1IGHhuKWzU2ZE8d94_sdG3J8DIuFjg8oh3kmBCKy9iIVfoPs0jwH-eXSUAFpi0ffdaryDnyUv92nQSS1Wrj3NaLThXXczZ8vb-7iSg78do9Fu1OEuN_e6grb_60X0H2MIlIlfmcJblMV0q0DKN0UzI_BCAKGva9Ge46IyRigFZzvB7HPN7OxfKGVz6dwRaPOJAhTUhBXIoLmjwQ1FeMjEQhXr3eTDt9v8Q0RB6swE0zC3LInwEZaaSF3o7G-bRosvAg96CoFjp8JkXbD9GBG_ymyFLs5z7OqaRGpyHNkSuSjdDC5w4k-eq55INlBh8tkGMOLJbq9emM9gkaa5KLLTcqBhcPQkAWAJQIS6-pjRatQA0CzDrhSe6hAb6FoClEKUPUY8CChtpXcqfHB1EoR7TYAM6b002yhOIxGdf1RjyyviPFG-vOvMR9MVPtscGNeW4aeSiNBw5HOg5N3ogKV0YQjb-9DIyqBx4ZblYOJpank7sPdSeuWQmrmg5lh9WiXzIJmzpsGilW4RcjMHUdtX6EdS6ABoICDaSnbYUa9javeyYwfyS0ejis8ajw3mtRZGdJbeD2TXXt-CeY8u0v0MJnwqDd96ujwoLoAxfV4L2wdk2tl9GeF6SFVKUZE5K0jLV0hE7C6uPtfEPil4x5KGh28Vrj6iLQeutr1HjyqA6qa2jrd6EfsjLxeeBcWs-gH_K20cygQCIsFs4XzOUqQfmefHHnYPF9g0mmiHSDUS_y9dJh5mFpUrErFxUgUMZ2z3Qc9sunoDU-Mcdu4zX0iDpkAou5ZYcu2ljxoswiFrPuBQCv9QBWuUp1kfQH8Hd0wRo33ccywXV-eiV3Oqld-6JLMPpu5IffTVM7Qgu_sExFGftPay1llT5GfawTAJda882aqOeYFsgvxGn2lzDLz-d-g4uPAuQf8EnzHh90F77kzgO-Tt9M4-lUMD1AqGoCUmvvYNq-R0Pk54nWX2ZrYD0AA5AFnn40oq0Q3bI62UF7uE2HxNHCnRLnAU4OYOQ4jSoEQPdIGkNNXhACK4QGKTd8d9N7uZkI6nUIb_aOjWWtX3TWd0aSz_9d9TmHvPU-_KJDXow-Z6YKTVit99APNz27JxZBlqiMSpCPRYs1zE21WoP-3ehmiE8fPP5ntJ-dh1fxmYqAR4hkwGJWq0aCW6_O0QL-YvZwxsjU4CVuA2YqHbbwRm9_BnyygM1-HbbBlE7TpIxZi9CRg6gk0-GDEpvZNuMU9XH_G9TOcIi2-HEtytyiCKDSqQk7ji9HqZRmg-Zqo59BPN7c2emBeAqir2SaFMzslJNl8wSIhpaW6EeIMNWxV2vJGxSu3jA_F2SWQCZ_4DozOCEJlTIrObmiHVR5Ii1mB2Mw2upE0Re07-WjFGtBvk4A1ZHxMoZ_-QpLrXp8ozUyzizX7VOMkV8NAXAxpz1qJgjHxWVGUZm8O5kOHpqDsbkBaLnSCuDbun8zoN_G3_kKmJ7njckv83u2hsbjXKkf8ABHlwb73cVZtJl2-YyyNWWHR1WccolQRrlQTAf-FLK-olJ81HjaHKUM6gzRv6lTg_Zfj0FKiYNvoiqS2oiqxjxocBa_7BuYqJO_vEHnbINxR491pqJ0IOR3vY8H3xVM9tDgiIbShj0cVql9LTMrzwhCCcuYXQ1iMh1qIPkpMKSersFClux_B_Y3ugwNLV4kn1AcMk-1pKXS9h91_mF0IAnUjmTBRqK55MTgEAt4PouQHVIB-dxX5KdwjXjurqFHmDiEpAwYzTP799HRsxLHV2tUPSD5Wod-bukb6gootPIUgEtNrW0QwPlDb7U-8AzuQWzGoFsRso7F81SVaHhg-tMvPhqg5VlBlj6rgDxg1A77--3WHFO9xq_U1k0tTixNvt24Tq7lV5Jdd1ajvx9x0j7OEzRGA2nCkjBqw4Gb8xq15qV4IcOGcti7n7FkTl1vi20wsFbLTHoJcAKVb_GW79ip-QEbXF3C9pDDenfRBGvng90w08j6YD4LBUQrjfeArTZP3PBwZeYMSowl2ov4QqtF57DxQx5DJGhf6EW79thvNzhKahS6JJhVApL339_bjAnIsG4njO-R_Mx9VhbqVj9NOlNyArDSkOapJiWkgdDHaLxDb8nW6S-SVc6s4pFqGFUkoN0FL7uXTRj2yRS5WQMHG-QkNETlBfr_D1iQuX7YxVbS16fomRlJlbXCVovESPk-HyszP1QAAAAAAAAAAAAAAAAAAAAAAAgsPFR4m",
+      "cryptosuite": "mldsa65-jcs-2025",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-mldsa"
+    }
+  ],
+  "issuer": {
+    "id": "did:web:openchapitas.org",
+    "url": "https://www.ciberacad.cl/",
+    "name": "Datagram CiberAcademy",
+    "type": [
+      "Profile"
+    ],
+    "image": "https://openchapitas.org/api/org/logo/f3a0c85f-94f9-461b-9fc6-c0a521480f1b.jpg?v=1794426790"
+  },
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://openchapitas.org/contexts/oc-v1.json"
+  ],
+  "evidence": [
+    {
+      "name": "Finalización del curso",
+      "type": [
+        "Evidence"
+      ],
+      "narrative": "Finalización satisfactoria confirmada para la nómina de emisión."
+    }
+  ],
+  "validFrom": "2026-11-11T20:17:13Z",
+  "credentialStatus": {
+    "id": "https://openchapitas.org/status/list-1#4264",
+    "type": "BitstringStatusListEntry",
+    "statusPurpose": "revocation",
+    "statusListIndex": "4264",
+    "statusListCredential": "https://openchapitas.org/status/list-1"
+  },
+  "credentialSubject": {
+    "id": "urn:uuid:d522505d-7d7e-41b8-a7f7-8bb472588c58",
+    "name": "Juan Carlos Araneda",
+    "type": [
+      "AchievementSubject"
+    ],
+    "identifier": [
+      {
+        "salt": "94ce8e7e5e742ae3",
+        "type": "IdentityObject",
+        "hashed": true,
+        "identityHash": "sha256$0f68e2befff3650278b0557034489b12f942fdf613810f2f6fbf0884499ebec9",
+        "identityType": "emailAddress"
+      }
+    ],
+    "achievement": {
+      "id": "https://openchapitas.org/achievements/DATAGRAM-INTRO-IA-FINALIZACION",
+      "tag": [
+        "Inteligencia artificial",
+        "Visión artificial",
+        "Aprendizaje automático",
+        "Chatbots"
+      ],
+      "name": "Introducción a la IA",
+      "image": {
+        "id": "https://openchapitas.org/badges/datagram-introduccion-a-la-ia.png",
+        "type": "Image"
+      },
+      "criteria": {
+        "narrative": "Completar satisfactoriamente el curso Introducción a la IA según la validación de Datagram CiberAcademy."
+      },
+      "tierLabel": "Finalización",
+      "description": "Certifica que ha completado satisfactoriamente el curso interactivo \"Introducción a la IA\", de carácter práctico y teórico, adquiriendo competencias en el uso de herramientas aplicadas a la visión artificial, aprendizaje automático y asistentes conversacionales (chatbots)",
+      "signatories": [],
+      "achievementType": "Certificate"
+    }
+  }
+}

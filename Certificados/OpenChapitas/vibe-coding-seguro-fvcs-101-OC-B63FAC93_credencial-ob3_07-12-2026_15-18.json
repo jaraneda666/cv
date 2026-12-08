@@ -1,0 +1,142 @@
+{
+  "id": "https://openchapitas.org/credentials/b63fac93-8cbf-415a-8df9-98a734e857e1",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "proof": [
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-08-25T13:52:13Z",
+      "proofValue": "0XafcK-UgdqfbOPME2X72qzaC6HLeCXReakWhpuNy_l7oRp8I2R4tjv7o-WBVG5qXkoK4c7ogIQ3AeD8gNUkDg",
+      "cryptosuite": "eddsa-jcs-2022",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-ed25519-v2"
+    },
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-08-25T13:52:13Z",
+      "proofValue": "WiYMLHRZuV459ORF4Hy-F4o0UBQzKNzTb91dt7YAWO-MjR2qkSd1Wkp3drgXup_SELHsNvXBjaf8Nyu0hKnLrkxDLkAvJnRh5GuNZmUmNNg4Kkyv8bwbVVi_R0JdUi2shv8pUhFCOSYAE63qgxkuRoZBR2J-fb_xxATKLZWuLBy4a8siznoxQZ-9J4lMMmB8Qtw-KhRW7pCIcTnwQWGxJOPOsqlBDVGk2X_Jjpdgc-XmpVK-_FNffxMFcVp4yJC02wC8X-fIWKUsBm2aIUDsWR9hI29P9faOsBCazw6J4_wnWuqrpIGo2GXtCXFf1cZFaEERaqaNzDW2VY8PzQ6-TcCrG85ROn39_4My7aFk1pTcBQDPD1R2DPLhtEc7Yh6b_bmF2Nh_MCLU_SuzAXWQvxeJ9yCbiU3G8F8lSg5TXVkpf--DmidCNV44I_XWjFKI9Cpizkphbe0uuga8q2eIuru9fwQfpWG1T2RgzZQxJzekXv7uBXHoUJiUEF9YTPWdvvT9ybJl8jSbyTcG95ppFGEjWWFIhKLAvMwkICaufH0tc2Bm6uNgghGnCZi0S_9nd4FDE6tivApuwH8LvHchV8O9qUSpz7v5sCebSi9JtYWf3VrmQJ6GAWZAW41YF-vduJ7G8pqtXHp3Gi48YYJej4nV8XMTBGjfb52AkEVy3oszQbXEDzHMclSef7_DOKSiNb-mxNNHs-g4apxVJQYwMusXE1NaWE-4Ipo7d27tACA3SSsz19nlRW19C7UqAOVWQjZnxJJni5-rvDgyIK_v3AFvskOW7aQxIAYh7lXPDXa1IghzZY2_Td-qqz5_Nqt_B701sl72BMLDdzIbklAJJwkjMrfnKEphB1zplS-CcnHDsyn_eijKoH4IWQaHxJty3EvYy3_G6xOB2gnFxoW0-dgSWz6-Cr6kpxQtvoudS8Ho8mu1yRi2egpQ_r1vQJCzVxvCO8u-S_HESeb7xp_hP7Mpbd1T-Yil8mMn9R5clTom_LNf-XTL11IVbO1WODDCajQZ-h-bWwRQmiQcwLpdSOs35PZCPy2N4zn69pzk9HRm6009F3bxgHrWjlQlDpIog0TzudkFGmUqKmn91XhNBRj9uvFLcal6-kgkuvT_s93d3H1s23Cmmm_a35eK8iJYN6shJg6JlDLtyOxalLE1N4NXuFCg2DgjF-TNmSfsejYKIpuBw1-pfc7TNq8YiSdeEFqA-hxwgrmFnfWI9lDReJH1vnwGzBm9gCTeigvVHvWxnH5bFrQciWbEqoWeFnoiPD0Lh3qKIDjAPWQEmNm6g0QMf_qm4DL84-ff66oY_ZpkV9P3vBFoizU6b4mX0wi5rZjSLdFFQQ41bHOkQc0V6IGTVVzV3S6npL8t-FKdVWTT6YBz2puFm6lOGT62RQIHe9qlNeSWSvzFCMzjc7rRTeGVi9QfLXOln-cmJNyZX2bAj_-085hTF-iRa4OhNarEzX-7l-rvycZPxWv_Qoacutxyxt_caxqAniebV4fmZTgoWPl5fSOELNj4V0cyzTa5YU1C6tih3NeOkVAonA6d3eZ91W6tmA_PCc9OjDYrOHsTYtSnBDJS4cFjFR4efvRymEJ8CNdcUtUu2LZbbAH9_F-ZdeuJ5dx_V5QrTeY9K0VQPTdIeLfv0SplbZcZCc1uJ_bBjClS1vl-tMMe5xRaLJoaIw79GzA9COd7K7YJErwzmnr_1AreLOrlUfWxL6sxBpQxBfmcF4WcaVXaSUslAf0pQlr0HvWJO8Xtnpm0ZShj9KHCxjaGuvOLvGzl8zENy6MeZlYckFw6a7zmtHprFrBKKaIBWpCSv4kS3mpI_hbDwLUZz0R2WsjoSi9lOB7GltpmJCQvJOxRlXAXAxVsln5hn4DuaIfJd4pXoEu2S9NXHDyhPNoekc_LERJoYMjIyb4Wgs9em9cGEGzlgouPXNTRzV62QiN6RYhS_9OrENifeogFZxBsivt3ZArmRMCfJ9pVjrtOgCNyhCueImBMNKP6zoqHUchvkgwS5_asZ6T4Ecd9idqSq7V2ZdyNMlnbWQnn5bZJzYn9o6wrTXsIyev59OsASqCAy6K6_Qpo02j0QkHutAP2fy7MbRgJCkuwQWnr50h_rtVBY_koQyjkBxXnoFQYoga6FHWqbRjAnshBcsl5YybkAFpTQVOo7wiNCCuBF2yXTVKtKs4OZL2InkJ0cfFccOVWGwjHBrDL3mkx-40BHnmnzMo1wJETWN67Z5vQZDPVoUMlLiGGJhHH9_jjLm5ux0ew3uhtD9h5lNT5H1C0OSpSuh7CX5a0cCoJHh5qTIFO3ZRV8hAlBiRJs0-fMk9mpCo7OaJoCLzBhYLqlBOD2WHkRGWVwd6Y_MyMOr7FP_apuMSPQN-d96V478AiQHv87HGxBo5z3ksM9TvmhscKa_Hvsqf-Daj8Ax8f31CQXYTqodfnPeZmswslVq8EWSmc9xVt2iH0uZqB_f3p8F0_ldn3xft3Qx-sGM0xtHJK6TLK8Rh7mjep9mes89TF1NWy6v9jjgfHR1K8vA8JfmQpAOMaC9LmzVJTBhX-W1OX47ozwA7wz5jHrLZB3l53zoqZAl2NAM5htUqkfcjo6eU7qzz8U-cuXqPMzNtkLEqyHIjPSBzOH7b1uB-7LQ8Cgn3qaOeaI0HJRYzAYbMqvhyeJbnlA9IUcCakH1VdkSMmuePdwTS-6SSfsEgT-KwE39kSPhIejocZjM8EVJA5PT99R3_rjG4KvIA3LcAXg9EBpWwqPChQW2LMo2kCOWpayB2XOMlEunmmKJYHwvY3qg73LlNzcSSy0EmvJ5tZ6xC8eW_vEUzhk76DFqheRPIKQYBoc4fWnKSAXjEmridqlDiit6en5iOIV62shp9KVUIpkbkS22TVUJ-cPXRzoJeVCQr1DNqFNmud24Ehn_Pd6gCJcDHvZjTnZYkix3MB_r2Ou3JgbcFTD8xwIbhVsNszpixRYnoeBVfqjFPMZx-jIeJrIxGkc4N5qJN9w8CqPDl2LVADGE5lzSo_SnxL5ia-qQt8HYkSWuz2VaKud-gm2-SkJUl4AZc13KqzEeFwj1qAuAJ1KTas_2Gj69wap4GpQvrjUY5Hn8vGC3d4N-q6dSrsq9sP7QF_NPFa9WCpD0g6lxvDyD-nleRJO5avHHG4pTZzx49iPRO9de34q9WWFqZ2ajb0lmt2zcVCI1GEzWG6c4hn3IKQz8DPWdkHXjub0UoaRJqOi9PRVDBvrCezB_31CBlyFrt126A-duxrQP6pi9LFD3bgz2trr4mfDPIvRNbww8_KmGSH_i9alwgxhHg-BX5RVJkWeaRzDSgqsaMJWr2Tvwo8kgrwcHS2-3kIjNGKEQXagVB2Z41ukl2g-gHGniioetO-4TwQhpDt043xYO5fGwgLc1mpqbwozOTV6LmAu2XdlSFgJiFui_Jr5AQ9FLOkhwZb9JiuxkrsTqP13lWehJ6MtRrkp4GVKmSeFlghM3wTqAJZX6ZGFcp5-lEvmepKUWbLJ9BlpygzEIzzj9Oc5h-cIS6bVXB8MG6G8Yf2DkJ5Ikkhk6ewmEqK8bS0yEFpptDTl6jR0dnGf4oZ27JdBY1_k-BWFgolT5o8kkIde_9jzrgX3wcCXPWA_mNe2j-vhffToCHhWzLadCsdzpMw2iesrN63vdwpNolgrV15q34HUhHeNVb1pobcTlQuFVx1emFfUPXY5kIrJAEXXer4oaq8HVzZh_FH4pB69xQ4oyh8ZHfex3S3oXRqYla9oMLvB0PuDd0rTpWqWe3Nc4IMb-Xuf-8uEomA7rORgFHEiHO9qsxgUr_O5wij9pwHd-8lSNsmZkRqIdW6zRR4GbeMR_XMtapioOmxAt1Zzu-Pij4X819tB7gKcVjKxbNjyWUwFn8pJXfi_WD0ey_7ida8zQ6RpRDIwlT-jyvAtBjFn-nUNvlInGtDSa0781rNp79KjjjtRgAym3N3LL0cPdYopLPXm2QagLLSgBjvQIhEJShAzsZ0YGQ-Ku2Uf14aDgpwwlhGGhmeXEbTb61Q_eTwW9FU0gCPBRltd_uOW5cPAk0aXY2s_O2h8gYlVs7UM3MsF-RftPX7E3RPrAyRXDvxeO5WMSZscyfJB6CAGJnPYz8SIVe5GygIU-lkAaTJOjpcfVkmCD1e0ADT7BbgLaQaao7tnID0nU8VT6Lq4nJ-P9kx-SB_eEkSzWJ8WcnW9RZsz9oZ6A9CybYFVrAqvLUn1PyBuHLUc6l1jZI_AEhjtsemFFjy8vBH4C5AfKInNrZCrnIKb0AvM45c4AuDUhvmgMhLwbc6mOlQpN97EjrVEVfBEt8jy1AdOOwWSl9hrgcbRFyTthtIUF6kzOD4_RBbYXaLrLTaMGaavyWK2AAAAAAAAAAAAAAAAAAAAAAAAAAABQsUHCAj",
+      "cryptosuite": "mldsa65-jcs-2025",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-mldsa"
+    }
+  ],
+  "issuer": {
+    "id": "did:web:openchapitas.org",
+    "url": "https://comunidadialatam.org",
+    "name": "Comunidad IA LATAM",
+    "type": [
+      "Profile"
+    ],
+    "image": "https://openchapitas.org/api/org/logo/63ac60ae-1f70-4b4a-8886-f1e8007f907b.png?v=1783730234"
+  },
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://openchapitas.org/contexts/oc-v1.json"
+  ],
+  "validFrom": "2026-08-25T13:52:13Z",
+  "credentialStatus": {
+    "id": "https://openchapitas.org/status/list-1#2593",
+    "type": "BitstringStatusListEntry",
+    "statusPurpose": "revocation",
+    "statusListIndex": "2593",
+    "statusListCredential": "https://openchapitas.org/status/list-1"
+  },
+  "credentialSubject": {
+    "id": "urn:uuid:eb2e0fc3-4616-4b34-9924-f270abd3814b",
+    "name": "Juan Carlos Araneda Morales",
+    "type": [
+      "AchievementSubject"
+    ],
+    "result": [
+      {
+        "type": [
+          "Result"
+        ],
+        "value": "7",
+        "resultDescription": "https://openchapitas.org/achievements/IALATAM-FVCS-101-V1-EXCELENCIA#nota-final"
+      }
+    ],
+    "achievement": {
+      "id": "https://openchapitas.org/achievements/IALATAM-FVCS-101-V1-EXCELENCIA",
+      "tag": [
+        "Curso OPEN",
+        "Vibe coding",
+        "Seguridad de IA",
+        "Agentes de IA",
+        "2026"
+      ],
+      "name": "Fundamentos del Vibe Coding Seguro · Distinción de Excelencia",
+      "tier": "platinum",
+      "type": [
+        "Achievement"
+      ],
+      "image": {
+        "id": "https://openchapitas.org/badges/ialatam-fvcs-101.png",
+        "type": "Image"
+      },
+      "funding": "scholarship",
+      "criteria": {
+        "narrative": "Otorgada a quienes completaron el curso OPEN Fundamentos del Vibe Coding Seguro (FVCS-101, versión 1) alcanzando la nota máxima de la escala chilena, 7.0, en todas las evaluaciones del programa. Es la distinción más alta del curso."
+      },
+      "duration": "5 clases · 7,5 horas · 1,5 h por clase · 17–21 de agosto de 2026",
+      "alignment": [
+        {
+          "targetUrl": "https://academy.8dot8.org/fundamentos-del-vibe-coding-seguro#programa",
+          "targetName": "Clase 1 · Gobierno del desarrollo seguro con IA: política, ISO/IEC 42001 e ISO/IEC 27001",
+          "targetFramework": "Programa FVCS-101 · Fundamentos del Vibe Coding Seguro",
+          "targetDescription": "Dicta: Alberto Barrera"
+        },
+        {
+          "targetUrl": "https://academy.8dot8.org/fundamentos-del-vibe-coding-seguro#programa",
+          "targetName": "Clase 2 · Spec-driven development seguro: pedir bien, dar contexto y revisar",
+          "targetFramework": "Programa FVCS-101 · Fundamentos del Vibe Coding Seguro",
+          "targetDescription": "Dicta: Rudy Pinochet"
+        },
+        {
+          "targetUrl": "https://academy.8dot8.org/fundamentos-del-vibe-coding-seguro#programa",
+          "targetName": "Clase 3 · Ingeniería de Sistemas Agénticos: Harness & Loop Engineering",
+          "targetFramework": "Programa FVCS-101 · Fundamentos del Vibe Coding Seguro",
+          "targetDescription": "Dicta: Cristián Rojas"
+        },
+        {
+          "targetUrl": "https://academy.8dot8.org/fundamentos-del-vibe-coding-seguro#programa",
+          "targetName": "Clase 4 · Ciberseguridad aplicada a la IA",
+          "targetFramework": "Programa FVCS-101 · Fundamentos del Vibe Coding Seguro",
+          "targetDescription": "Dicta: Matías Tillerías"
+        },
+        {
+          "targetUrl": "https://academy.8dot8.org/fundamentos-del-vibe-coding-seguro#programa",
+          "targetName": "Clase 5 · Del prototipo a producción: verificación en el loop, checklist y hábitos",
+          "targetFramework": "Programa FVCS-101 · Fundamentos del Vibe Coding Seguro",
+          "targetDescription": "Dicta: Rudy Pinochet"
+        }
+      ],
+      "tierLabel": "Curso OPEN · Distinción máxima",
+      "description": "Acredita la máxima distinción de Fundamentos del Vibe Coding Seguro (FVCS-101), curso OPEN gratuito de la Comunidad IA LATAM junto a 8.8 Academy — Ciclo N°4, dictado del 17 al 21 de agosto de 2026. Cinco clases y 7,5 horas para construir software asistido por IA sin perder el control ni la seguridad, alrededor de un modelo mental simple —spec, loop y harness— aplicado a agentes como Claude Code, Cursor, Copilot o Lovable, con un proyecto real de punta a punta y un marco de gobierno anclado en ISO/IEC 42001 e ISO/IEC 27001.",
+      "signatories": [
+        {
+          "name": "Sebastián Vargas",
+          "title": "Dirección Académica del curso · Director Académico, 8.8 Academy"
+        }
+      ],
+      "achievementType": "Certificate",
+      "creditsAvailable": 7.5,
+      "resultDescription": [
+        {
+          "id": "https://openchapitas.org/achievements/IALATAM-FVCS-101-V1-EXCELENCIA#nota-final",
+          "name": "Nota final",
+          "type": [
+            "ResultDescription"
+          ],
+          "valueMax": "7.0",
+          "valueMin": "1.0",
+          "resultType": "Result",
+          "requiredValue": "4.0"
+        }
+      ]
+    }
+  }
+}

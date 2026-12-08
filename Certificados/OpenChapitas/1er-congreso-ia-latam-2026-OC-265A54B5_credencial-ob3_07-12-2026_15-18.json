@@ -1,0 +1,85 @@
+{
+  "id": "https://openchapitas.org/credentials/265a54b5-bd1c-4d62-83c7-cae9d5c65a04",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "proof": [
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-08-01T03:40:32Z",
+      "proofValue": "mTeC_PAJkJjNkpeGoAutCfh2WI1EvASg-ooJzqtNvQoaNclcdyyk9xuKlLYXsCAMA09-1_Z-RZSWmlMiXr__Cw",
+      "cryptosuite": "eddsa-jcs-2022",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-ed25519-v2"
+    },
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-08-01T03:40:32Z",
+      "proofValue": "GhtoyvKZ9bO8DUZyqn9o2EjASScb1WyDxbE87z6gF9AoxkNf0HP6b4papmh6VcwKW7tPk4d3hQLq1MbCFaDJhJHUsPncxaqj8Cl09PIczhCt4MymY8iNYyedptNWz-s-F1cr9ti9_fn92cP4r8rzl_xioy6SHLoC8D0HR6pUlhmB1KMeDfClNz-IYd0LUuSyfqjp__M0iYJCtw0RZdlLQn8g9q3wDZD8thuaoZjdvCSBpGA7giCp8q3rL8Vvb4GT9GF438HwkKkn3gRlrE7tBSAlYzrdyF1KaPx30167ChQX6Cl-Jva2gIeYhHxHfJX3HiVgadxjbcR-FNHQmr64xAHxH1zNSUitVaQ9XXUa-CxwdE0QX0wwxVqL4MgCQ3MUVeh_tNTU7nfa_xZtytInm-pobHXlEpAzjFS2Buyl-M6Jw-zE4v9LxUYEVAm1uG65-wtrtPPp5rjuvINNFWwPupS8q111Qh4CiBgYLKeaiO5vxkPottxS7xIFhVHyOOSKftmQsRiOyGnvW4g4VR-zCzn9bI8KWB-PSW-qho1GRPafM-o6I2oS1crDFfsWeSdUH-io44BWMi1kiishIW3KmX-fM2XIYep0D8ORqDHhEXUwPY-ylMz75HqoUv2rpXYBraw5UEZyHMcJGD9W5P2DJgbb5Y61-BEdTx09ybRiqo8EOMR8oi4Az40EHpVBmbPt-LZLUbMjC24gJAE-4c3GAmlZZksyJzY1P8zy8d45Jl8iErmLZjSOu87gqJJFpqPSUmWgGT8804qailQeDlPPzl3pDFpfnSzc6zh1BQoz3F3hxFIkxZQaCtpYQsCSY_AzVLqm8ILlfvJRzQSBXeseZ80rmPbcelkEgeEWmNvUXU7hPqQJFDLIC-rdTq0z4j_upCPhTLMpJxlcwSWDqO6e8-jYtYtV9udtz3OiX7fKj0TYlvuX3NMSe8nzNY9OfptBBA6l2c3n4T-FNgXuRFfBJGgzqKTnZYCbrxJ4ox6Ppym8Ro1RALeRM0t4JlEjB3Qgv08MtokIi5aYa8ZdArTfQ0x7FETLpS36K7PxR3gsdIaUm5ETa34fE3PCOzZtFCk9C7gK7965Vs7Sz_ik3vXasbMhtPZtn2TrAR-BJy8frvFKiMC63CGk-IDXQhzVcnAqvk55ihzeI5tgxirWYlwnvzdn-kASYB5EVCz5iZT9kFXRZYjOR9UfGR9Ta0LpDwHB0iLg_XZKPJKft0VjMNWEpG2MnRsT5IQMJBggbRZnRcZABXzlPB0D6g4Nf4CfRdlB4gKjoLxHMqVnMDRQZSuu5hlkqmZBxqmLAqaiVtXfDPevQv9ArEmPdoBqOAP4BcsstsHX3Ty7Lw_q1dDigOOLKN4H6vP1LFZjKqJmeJKiyDSE2UbsimuP0Zi6KOoyA_wkJLq5awhYHHIgtrmWqLFrssXOmi7dLR1bthDTpJOkvVJ5xakGcS-450eqmBuX3zKRPgUgz0xIXv7Rnb0BOC0wgGUJPlh68q6Vf7EQqpDYGuJpNtMQ8Md343RUj-QAiutiyuIZkqBvCFi8K84iiktm2nzBGnQzhGnYDVKRVENXoaIrcHUn_fyNokLwi2R5Zu4c3F6JF9fFYZI3DzrF-wXGJ-XsPiiipaGOESgd2ALEOW1u45lmpFV8DL5hRNpWZ1XOOhrOreVsoWZF41EWiAvRt_c2E0G6eyBPWz5VeuZowYPn4EeD_9n91Tb2Ah0yJAVjADQ7YsQiho_KhMBiEpO8iogqeIPfhd8kEABEP3mvP-IUZbxtGt3F06qQNeq7dPX_3ghaFi6l5q_SDq-ERQjEqpz4eA0tAaO72a301eNyWtZBTaubSQHlxo83Cqt5JD3gMzAq9ncv-nmz_zXjes00lABknKXzdXbNHW13HQUPSq0i5reQFX334Nesj6R71OxO04lYMku-c-CTPAzCPpwEea-Z1lj4N4s3EJVobmqRkL3bIYjcezBtN3HG2S6jm6DRmjQfDXce07rfoDbePitnSnjcWPi52BuIKcFiqVVEazPJhHVY-SozomdiDFgxsy0E4yx1k7P3DxWMFPJU5GvxRK-ZW6z_-O_3PnkDqU8SLkJAkfRpb7svRB9cI-e_Jv4kYG01BC7gk5K-Jet_9lSb8gJ8F6zYvTgtiDjJ5PUA02Y2M9nMgxmH1GxSKD66jjVmm154iHLEYgkihlxeFXe6gX3uy771fO4H9Q1QRlkXUIx9S8KxYvH2AYj4gm9a4MRj_VKmd-KIqjawI78ZBivLPeJ_4kgWPhMZpEhRq1cOS3_ZdfpUjyogtMe1wWBiKsvtqpmuMEX8rs0xaOnlAea74sOjjaq1Lk6BOehgiowgU3JhZmMbk9Bf_apIVWvw-8Wj9MZ-wE8ZL2P7xb28XpxkvHovr7s6QXWx9P1DKfyeFbtGs78Q6ZK6-SjKL8yu9Nr7Nga9Av-cxjq44ZJtexx5sotIafIDpnMglAUYfgL4fsBMxeH0zUXrsLjhy9AF1GoLqsGPeU168GuBqMsBk0VHj2pMIYGWMYefwEbQ9FUeJNZeHoBNZdQrmyCSrWSDBD1JbEuXI9yUT_aR6wxZklQZQS6MtU9FRxaHGbrx5tAXPHSnZpzMgfeX2DWEY-zNVRZECaLij5SGMvHU5ZXc-aWNMRf2lUAdqqV2dWTcR6ddkEm73ifAKZbQDCQ5-pNapkADezLnwOCjcPt1w_GGphf_CbgzsjChu_iMhY55JxHR1AT59RELbCQytvTIciZJK0Y_AjuMKsVfAexeBd3nyUqq99KM_FO_4hci2pVH6R1SJ68jSiyuG3ksrughGsleycXGKaf8-Lq6CPf9XRKqt8oUgBCt-qxt2mfwq8umsmf6DdtmX911SS_fcLhD_wUP5ipyf9i8CzaS5vJuqLNgJqxzyP3F6Tea6Sd6hCGpvPjeNWPiZY5mENhnleQMEWx5r-VU8qJGfZOnHxkFOOynpoHRLJiqXDuimz1PMRCBQMKGY79OSamnw7U8hRIg3Au5FPTwTYoY2pdBLEmR9mxA6PoQtDCa4fZOhfRYXF4m4oOwR6HZwVqvs3HFhQvkPUcIQz6i9nnd6qLtBBb4hoKtdWYZnoZUzjST7vEjEsm4bBJLslZiWN0nU1w6xRUE4hJHzuiDgU-mambNzJGmFMIpDi7VZzm4TIL3xpb3tmSRCi2oYYItz8tLzADAOumRQDf0yOhhQLYZb5-c0rQh4TGu7BKqc97uAmTEk6wbCaEHdi0hIA8rAyPlZnDqw1JanACb1RGOvW6V0_VZysAl9Q5uBYTzmaWO8KsgiOUOtOKjBkl-j_6g4XLV4_oLUP6n7d0LkD8lVqgoRzKCEsV-XK6qhoVEcgQhx3m3uUoT0ZLs12igb1Up40Ou6YwDbAzx1-etrw0_xZNZ2LdFD6od78sfWQwy4adT7NATJT1E1uEGR91xI67rcJrEH9awt4_ITuhCDUGt7ci75RqiDrw5hwC-HaFfdces921hpkSLsR3GVdGoPhy2mfczWwcpSYMgW2YsaWmxZ-9PL4xp8Ocf3oHwAUY_py0UQsAnRSc1-eu4QuMdA8-6dV_kWGwLa0sbiAU6tItTXQ5J4aG0HNSUcYqGamRogYOs_32eM77TQwGe3hKXd8fDFWGivvucCMi_vdiInCJ6m6fJrjFYHxqF866Wzom3UF5Z7UsOV48OHGPDWWiy6B9J2oDg00My8RhJ110EKWFpM6gdHQYVEFJINvNJ9galbgApf9Y6jvve3RM6RSRf5xExWxWD1EblOXbRG1n35OnfZfwjOoKW4qvjlPxFhmoo5OX_kQ-dyrX3OD4NU5IAkvsXtgsD3hy5t1qJ-Kg4FdodTwP9z5Y_VZpnufv1l9YJNHcEwd5RjQrsZT3jO4aT_goYwmMtLWEMWbqczR5y7PqFlsp5iB_--8J3dLrkQKaEvZPzHyJ1zRi_0KkX8bE466rngkOqbMmRnssADw10cO3DLcIzDCgB0ATEbRAMsd8aEdlQ-Ggj7fbyMSQ9lFOZJ0UQstTUxDETUTf9ElhzkuXKz_CoTFucTUVs0jLw4Mxn1MXNOG2w95zW4lV5JxnaZhN6reIfUdOlHn8uL30vx8wQ0VSI8rWxtdD74LlKraBIMCRxiPHEUy_qb3caQypF8IrXLBYS-xxglFC4oaaLyEE4bJpiIrjWMqb7VXLSB7SlqkhEMDu4HgGc-vVg2ALmtN5EQwrJ3PAfiOiZAeokZIMVkFnBND6SLNMUbS8r_A4PERvHih6NeZofqu_xhGZEpZ_oGMPstaA_F5ff2GLa4I3_fVuKyINNfuRF_mHv-I6U7QjTWClkZwwZghReLcbyrLIBMWR3iZOxwd8NKE1PpLHH6P5ueoc1tdk-vtLb3we54gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACRIVGB0g",
+      "cryptosuite": "mldsa65-jcs-2025",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-mldsa"
+    }
+  ],
+  "issuer": {
+    "id": "did:web:openchapitas.org",
+    "url": "https://comunidadialatam.org",
+    "name": "Comunidad IA LATAM",
+    "type": [
+      "Profile"
+    ],
+    "image": "https://openchapitas.org/api/org/logo/63ac60ae-1f70-4b4a-8886-f1e8007f907b?v=1783730234"
+  },
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://openchapitas.org/contexts/oc-v1.json"
+  ],
+  "validFrom": "2026-08-01T03:40:32Z",
+  "credentialStatus": {
+    "id": "https://openchapitas.org/status/list-1#121",
+    "type": "BitstringStatusListEntry",
+    "statusPurpose": "revocation",
+    "statusListIndex": "121",
+    "statusListCredential": "https://openchapitas.org/status/list-1"
+  },
+  "credentialSubject": {
+    "id": "urn:uuid:d9f39df6-e8f8-41d4-a96f-1ab1cfb68304",
+    "name": "Juan Carlos Araneda",
+    "type": [
+      "AchievementSubject"
+    ],
+    "identifier": [
+      {
+        "salt": "f4371e6bca97d589",
+        "type": "IdentityObject",
+        "hashed": true,
+        "identityHash": "sha256$98820702d9ee03b0aea94004f5307d60492120125c4783ff4d531ecf7d67ad2f",
+        "identityType": "emailAddress"
+      }
+    ],
+    "achievement": {
+      "id": "https://openchapitas.org/achievements/IALATAM-CONG-2026",
+      "tag": [
+        "Asistente",
+        "Congreso en vivo"
+      ],
+      "name": "Asistente del 1er Congreso IA LATAM 2026",
+      "tier": "gold",
+      "type": [
+        "Achievement"
+      ],
+      "image": {
+        "id": "https://openchapitas.org/badges/congreso-ialatam-2026.png",
+        "type": "Image"
+      },
+      "criteria": {
+        "narrative": "Otorgada a quienes asistieron al 1er Congreso IA LATAM 2026."
+      },
+      "duration": "20 horas de formación continua",
+      "description": "Reconoce la asistencia y participación en el 1er Congreso IA LATAM 2026 — encuentro en vivo de la comunidad, con 28 ponentes de 8 países. Acredita 20 horas de formación continua en inteligencia artificial, su desarrollo y su seguridad.",
+      "achievementType": "Badge"
+    }
+  }
+}

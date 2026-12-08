@@ -40,7 +40,7 @@ Especializado en la implementación y securitización de infraestructuras híbri
 
 En el área de **Ciberseguridad**, cuenta con experiencia probada en evaluaciones de seguridad ofensiva (Pentesting Web, Red Team), análisis y gestión de vulnerabilidades (Nessus, Qualys, Burp Suite, Kali Linux), auditorías de cumplimiento bajo **ISO/IEC 27001** (Auditor Interno Certificado), **CIS Benchmark**, **PCI DSS** y **OWASP**, hardening de sistemas, auditoría de identidades (IAM, RBAC, MFA) y securitización de entornos **Microsoft 365**, **Google Workspace** y **GCP**.
 
-Como **Auditor Interno Certificado ISO/IEC 27001 (CertiProf / Hacker Mentor)**, posee sólida formación y práctica en la evaluación y mantenimiento de Sistemas de Gestión de Seguridad de la Información (SGSI), análisis de brechas (Gap Analysis), auditorías de conformidad de controles del Anexo A (ISO/IEC 27002), matrices de riesgo y planes de tratamiento de no conformidades.
+Como **Auditor Interno Certificado ISO/IEC 27001 (CertiProf)**, posee sólida formación y práctica en la evaluación y mantenimiento de Sistemas de Gestión de Seguridad de la Información (SGSI), análisis de brechas (Gap Analysis), auditorías de conformidad de controles del Anexo A (ISO/IEC 27002), matrices de riesgo y planes de tratamiento de no conformidades, junto con experiencia práctica en **LLMs locales (Ollama, LM Studio), arquitecturas agénticas (RAG, ReAct, MCP, n8n), Red Teaming de LLMs** y estudio técnico del marco **ISO/IEC 42001 (AIMS)**.
 
 ---
 
@@ -50,7 +50,8 @@ Como **Auditor Interno Certificado ISO/IEC 27001 (CertiProf / Hacker Mentor)**, 
 - **Auditoría Interna SGSI (ISO/IEC 27001:2022):** Planificación, ejecución y reporte de auditorías internas bajo directrices ISO 19011; evaluación de conformidad de cláusulas 4 a 10 y controles del Anexo A (organizacionales, personas, físicos y tecnológicos); evaluación de Declaración de Aplicabilidad (SoA), gestión y mitigación de riesgos de seguridad de la información, redacción de informes periciales de auditoría, levantamiento de No Conformidades (NC) y seguimiento de acciones correctivas (CAPA).
 - **Seguridad Ofensiva & Defensiva:** Web Application Pentesting, Red Team, Blue Team (ciberinteligencia, forense y respuesta a incidentes), Ethical Hacking.
 - **Análisis de Vulnerabilidades & SAST/DAST:** Nessus, Qualys, Burp Suite, Kali Linux, Prisma Cloud (SAST), OWASP Top 10, CWE, CVSS 4.0.
-- **Normativas & Cumplimiento:** ISO/IEC 27001 (Auditor Interno Certificado I27001IA™ por CertiProf / Hacker Mentor), CIS Benchmark, PCI DSS, controles de acceso, gestión de riesgos, Least Privilege, MFA, RBAC.
+- **Normativas & Cumplimiento:** ISO/IEC 27001 (Auditor Interno Certificado I27001IA™ por CertiProf), estudio técnico ISO/IEC 42001 (AIMS), CIS Benchmark, PCI DSS, DPO (Ley 21.719 / RGPD), controles de acceso, gestión de riesgos, Least Privilege, MFA, RBAC.
+- **IA Generativa, LLMs Locales & Seguridad de Agentes:** Despliegue local con Ollama y LM Studio, arquitecturas agénticas (RAG, ReAct, MCP, n8n), Red Teaming de LLMs (Prompt Injection, Jailbreaking) y proyectos open-source (`ai-pentest-agent`, `ai-redteam-llm-pentest`, `soc-agentico-siem-analyzer`, `llm-hardware-vram-calculator`).
 - **Securitización de Plataformas Cloud & Endpoint:** Microsoft Defender (Endpoint, Office, XDR), Microsoft Intune (MDM, MAM, Conditional Access, Autopilot), Google Workspace Security, GCP.
 
 ### 🌐 Redes e Infraestructura de Comunicaciones
@@ -136,55 +137,62 @@ Como **Auditor Interno Certificado ISO/IEC 27001 (CertiProf / Hacker Mentor)**, 
 
 | Carrera / Programa | Institución | Estado / Periodo | Documento de Respaldo |
 | :--- | :--- | :--- | :---: |
-| **Ingeniería en Ciberseguridad** | Instituto Profesional IACC | *Marzo 2025 – En curso* | [Certificado Alumno Regular (PDF)](Certificados/CERTIFICADO%20ALUMNO%20REGULAR.pdf) |
-| **Ingeniería en Informática** | Instituto Profesional INACAP | *2019 – 2020* | — |
-| **Ingeniería en Telemática** | Instituto CIISA | *2010 – 2011* | — |
-| **Analista de Sistemas** | DUOC UC | *Carrera cursada* | — |
+| **Técnico en Ciberseguridad** | Instituto Profesional IACC | *Marzo 2025 – En curso (Proyecto de Título)* | [Certificado Alumno Regular (PDF)](Certificados/iacc-certificado-alumno-regular.pdf) |
+| **Diplomado en Fundamentos de Ciberseguridad y Redes Inalámbricas (400 hrs)** | Instituto Profesional IACC | *Aprobado Diciembre 2025* | [Diploma (PDF)](Certificados/iacc-diplomado-fundamentos-ciberseguridad-redes-inalambricas.pdf) |
+| **Ingeniería en Informática** | Instituto Profesional INACAP | *2019 – 2020 (Incompleta)* | — |
+| **Ingeniería en Telemática** | Instituto CIISA | *2010 – 2011 (4 semestres, congelado)* | — |
+| **Analista de Sistemas** | DUOC UC | *Cursado, no titulado* | — |
 
 ---
 
 ## 📜 Certificaciones y Especializaciones Técnicas
 
-Todas las certificaciones listadas a continuación cuentan con verificación oficial (8.8 Academy / IA LATAM / HolaMundo / Google & Coursera / Cisco / BIG school / SENCE / IACC / Hacker Mentor / Diplomados en Ciberseguridad) y sus documentos respaldatorios se encuentran almacenados y accesibles dentro de este repositorio:
+Todas las certificaciones listadas a continuación cuentan con verificación oficial (CertiProf / BugsCode / OT Security LATAM / 8.8 Academy / Comunidad IA LATAM / Datagram / Comunidad DOJO · WoSEC / NicaSecurity / HolaMundo / Google & Coursera / Cisco / BIG school / SENCE / IACC / Diplomados en Ciberseguridad) y sus documentos respaldatorios se encuentran almacenados y accesibles dentro de este repositorio:
 
 | Certificación / Curso | Institución Emisora | Horas / Fecha | Código / Hash de Verificación | Documento Verificado |
 | :--- | :--- | :---: | :---: | :---: |
-| **Certified ISO 27001 Internal Auditor (I27001IA™)** | CertiProf / Hacker Mentor | 10-11-2026 *(Vigencia 2029)* | [`JLRRLLDKFHF-WKCKWQZHC-YTYQWSDGSB`](Certificados/classmarker-certificado-examen-auditor-interno-iso-27001.pdf) | [Certificado Oficial (PDF)](Certificados/certiprof-certificado-auditor-interno-iso-27001-i27001ia.pdf) • [Comprobante de Examen (PDF)](Certificados/classmarker-certificado-examen-auditor-interno-iso-27001.pdf) |
-| **Obsidian: Tu Segundo Cerebro con IA** | HolaMundo (holamundo.io) | 25-09-2026 | `fkkmmwl5pn` | [Diploma (PDF)](Certificados/holamundo-diploma-obsidian-segundo-cerebro-con-ia.pdf) |
-| **Hacking con Inteligencia Artificial (HKAI-105)** | 8.8 Academy | 30 hrs (08-08-2026) | [`OC-9F78B5CF`](https://openchapitas.org) | [Diploma (PDF)](Certificados/8dot8-diploma-hacking-con-ia.pdf) |
-| **Fundamentos del Vibe Coding Seguro (FVCS-101)** | 8.8 Academy / IA LATAM | 7.5 hrs (25-08-2026) | [`OC-B63FAC93`](https://openchapitas.org) (Distinción de Excelencia - Nota 7.0) | [Diploma (PDF)](Certificados/8dot8-ialatam-diploma-vibe-coding-seguro.pdf) |
-| **1er Congreso IA LATAM 2026** | Comunidad IA LATAM | 20 hrs (01-08-2026) | [`OC-265A54B5`](https://openchapitas.org) | [Diploma (PDF)](Certificados/ialatam-diploma-1er-congreso-2026.pdf) |
-| **Gobernanza, Riesgo y Cumplimiento Aplicado a la IA v.1** | Diplomados en Ciberseguridad | 90 hrs (29-09-2026) | Acreditado Carlos Lobos de Medina | [Diploma (PDF)](Certificados/Diplomado-Ciberseguridad-Gobernanza-Riesgo-y-Cumplimiento-IA.pdf) |
-| **Estándares de Ciberseguridad, Privacidad e IA v.1** | Diplomados en Ciberseguridad | 15 hrs (29-09-2026) | 15 Créditos CPEs (Nota 6.9) | [Diploma (PDF)](Certificados/Diplomado-Ciberseguridad-Estandares-Privacidad-e-IA.pdf) |
-| **Foundations of Cybersecurity** | Google / Coursera | 11-05-2026 | [`ILP8K39Z84KU`](https://coursera.org/verify/ILP8K39Z84KU) | [Ver PDF](Certificados/Google-Cybersecurity-Foundations-of-Cybersecurity.pdf) |
-| **Play It Safe: Manage Security Risks** | Google / Coursera | 11-05-2026 | [`MZO453LGFF4R`](https://coursera.org/verify/MZO453LGFF4R) | [Ver PDF](Certificados/Google-Cybersecurity-Play-It-Safe-Manage-Security-Risks.pdf) |
-| **Connect and Protect: Networks and Network Security** | Google / Coursera | 11-05-2026 | [`QX76OD61KJUN`](https://coursera.org/verify/QX76OD61KJUN) | [Ver PDF](Certificados/Google-Cybersecurity-Connect-and-Protect.pdf) |
-| **Tools of the Trade: Linux and SQL** | Google / Coursera | 11-05-2026 | [`3N91VMLL06JE`](https://coursera.org/verify/3N91VMLL06JE) | [Ver PDF](Certificados/Google-Cybersecurity-Tools-of-the-Trade-Linux-and-SQL.pdf) |
-| **Assets, Threats, and Vulnerabilities** | Google / Coursera | 11-05-2026 | [`E0A944HNLGIX`](https://coursera.org/verify/E0A944HNLGIX) | [Ver PDF](Certificados/Google-Cybersecurity-Assets-Threats-and-Vulnerabilities.pdf) |
-| **Sound the Alarm: Detection and Response** | Google / Coursera | 11-05-2026 | [`KW3AWNZLZBTL`](https://coursera.org/verify/KW3AWNZLZBTL) | [Ver PDF](Certificados/Google-Cybersecurity-Sound-the-Alarm-Detection-and-Response.pdf) |
+| **Certified ISO 27001 Internal Auditor (I27001IA™)** | CertiProf | 10-11-2026 *(Vigencia 2029)* | [`JLRRLLDKFHF-WKCKWQZHC-YTYQWSDGSB`](Certificados/classmarker-certificado-examen-auditor-interno-iso-27001.pdf) | [Certificado Oficial (PDF)](Certificados/certificado-iso-27001-auditor-interno-i27001ia.pdf) • [Comprobante de Examen (PDF)](Certificados/classmarker-certificado-examen-auditor-interno-iso-27001.pdf) |
+| **Caido Proxy Web · Diploma de Aprobación (Nivel Gold)** | BugsCode | 10 hrs (28-11-2026) | [`OC-FA100C90`](https://openchapitas.org/credentials/fa100c90-1248-4635-8266-4859a64924d4) | [Diploma (PDF)](Certificados/OpenChapitas/caido-proxy-web-bugscode-OC-FA100C90_diploma_07-12-2026_15-18.pdf) |
+| **Congreso OT LATAM 4 · Ciberseguridad Industrial** | OT Security LATAM | 2 CPE (14-09-2026) | [`OC-0914206A`](https://openchapitas.org/credentials/0914206a-8c9c-4908-8291-afe9246510e9) | [Diploma (PDF)](Certificados/OpenChapitas/congreso-ot-latam-4-OC-0914206A_diploma_07-12-2026_15-18.pdf) |
+| **II Congreso Académico IA LATAM 2026** | Comunidad IA LATAM / CICE-IA | 15 hrs · 2 CPE (09-11-2026) | [`OC-C16E834B`](https://openchapitas.org/credentials/c16e834b-7b78-4583-bf3b-4f6f10a13026) | [Diploma (PDF)](Certificados/OpenChapitas/ii-congreso-academico-ia-latam-2026-OC-C16E834B_diploma_07-12-2026_15-18.pdf) |
+| **Introducción a la IA** | Datagram CiberAcademy | 11-11-2026 | [`OC-6D67E893`](https://openchapitas.org/credentials/6d67e893-8731-401b-9d17-bd3d03780087) | [Diploma (PDF)](Certificados/OpenChapitas/introduccion-ia-datagram-OC-6D67E893_diploma_07-12-2026_15-18.pdf) |
+| **Bootcamp Analista SOC – Operación y Respuesta** | Comunidad DOJO / WoSEC Panamá | 24 hrs (Oct 2026) | Acreditado | [Certificado (PDF)](Certificados/dojo-wosec-bootcamp-analista-soc-n2-certificado.pdf) |
+| **MOMOTOMBO CTF — NicaHackFest 2026** | NicaSecurity / WhoamiLabs | 40 hrs (Nov 2026) | `NHF26-MOM-PAR-030` | [Certificado (PDF)](Certificados/nicahackfest-2026-momotombo-ctf-certificado.pdf) |
+| **NicaHackFest 2026 — Staff Voluntario** | NicaSecurity Community | Nov 2026 | [`4602b8ec...`](https://credsverse.com/credentials/4602b8ec-6870-4f3d-8bad-97b3074d1b17) | [Certificado (PDF)](Certificados/nicahackfest-2026-staff-certificado.pdf) |
+| **Obsidian: Tu Segundo Cerebro con IA** | HolaMundo (holamundo.io) | 25-09-2026 | `fkkmmwl5pn` | [Diploma (PDF)](Certificados/obsidian-tu-segundo-cerebro-con-ia.pdf) |
+| **Hacking con Inteligencia Artificial (HKAI-105)** | 8.8 Academy | 30 hrs (08-08-2026) | [`OC-9F78B5CF`](https://openchapitas.org/credentials/9f78b5cf-72ec-4f39-9286-7cc3b618d063) | [Diploma (PDF)](Certificados/OpenChapitas/hacking-con-ia-hkai-105-OC-9F78B5CF_diploma_07-12-2026_15-18.pdf) |
+| **Fundamentos del Vibe Coding Seguro (FVCS-101)** | 8.8 Academy / IA LATAM | 7.5 hrs (25-08-2026) | [`OC-B63FAC93`](https://openchapitas.org/credentials/b63fac93-8cbf-415a-8df9-98a734e857e1) (Excelencia 7.0) | [Diploma (PDF)](Certificados/OpenChapitas/vibe-coding-seguro-fvcs-101-OC-B63FAC93_diploma_07-12-2026_15-18.pdf) |
+| **1er Congreso IA LATAM 2026** | Comunidad IA LATAM | 20 hrs (01-08-2026) | [`OC-265A54B5`](https://openchapitas.org/credentials/265a54b5-bd1c-4d62-83c7-cae9d5c65a04) | [Diploma (PDF)](Certificados/OpenChapitas/1er-congreso-ia-latam-2026-OC-265A54B5_diploma_07-12-2026_15-18.pdf) |
+| **Gobernanza, Riesgo y Cumplimiento Aplicado a la IA v.1** | Diplomados en Ciberseguridad | 90 hrs (29-09-2026) | [`Credly`](https://www.credly.com/badges/f3981f0c-f9c7-4749-8936-e4e60ead337b) | [Diploma (PDF)](Certificados/Diplomado-Ciberseguridad-Gobernanza-Riesgo-y-Cumplimiento-IA.pdf) |
+| **Estándares de Ciberseguridad, Privacidad e IA v.1** | Diplomados en Ciberseguridad | 15 hrs (29-09-2026) | [`Credly`](https://www.credly.com/badges/675e6825-9bce-4548-8cbe-81f5b314a0bd) (Nota 6.9) | [Diploma (PDF)](Certificados/Diplomado-Ciberseguridad-Estandares-Privacidad-e-IA.pdf) |
+| **Foundations of Cybersecurity** | Google / Coursera | 11-05-2026 | [`ILP8K39Z84KU`](https://coursera.org/verify/ILP8K39Z84KU) | [Ver PDF](Certificados/google-certificado-seguridad-cibernetica.pdf) |
+| **Play It Safe: Manage Security Risks** | Google / Coursera | 11-05-2026 | [`MZO453LGFF4R`](https://coursera.org/verify/MZO453LGFF4R) | [Ver PDF](Certificados/google-certificado-play-it-safe.pdf) |
+| **Connect and Protect: Networks and Network Security** | Google / Coursera | 11-05-2026 | [`QX76OD61KJUN`](https://coursera.org/verify/QX76OD61KJUN) | [Ver PDF](Certificados/google-certificado-seguridad-redes.pdf) |
+| **Tools of the Trade: Linux and SQL** | Google / Coursera | 11-05-2026 | [`3N91VMLL06JE`](https://coursera.org/verify/3N91VMLL06JE) | [Ver PDF](Certificados/google-certificado-seguridad-cyber.pdf) |
+| **Assets, Threats, and Vulnerabilities** | Google / Coursera | 11-05-2026 | [`E0A944HNLGIX`](https://coursera.org/verify/E0A944HNLGIX) | [Ver PDF](Certificados/google-certificado-seguridad.pdf) |
+| **Sound the Alarm: Detection and Response** | Google / Coursera | 11-05-2026 | [`KW3AWNZLZBTL`](https://coursera.org/verify/KW3AWNZLZBTL) | [Ver PDF](Certificados/google-certificado-cybersecurity-sound-the-alarm.pdf) |
 | **Primer Ejercicio Nacional de Ciberseguridad** | Ejercicio Nacional de Ciberseguridad | 2026 | Participación Acreditada | [Ver PDF](Certificados/Primer-Ejercicio-Nacional-de-Ciberseguridad.pdf) |
-| **1er Ciclo de Charlas CTF Metaverso Talca** | CTF Metaverso Talca | 2026 | Constancia de Asistente | [Ver PDF](Certificados/Certificado-1er-Ciclo-Charlas-CTF-Metaverso-Talca.pdf) |
-| **Entrenamiento Auditor Interno ISO/IEC 27001** | Hacker Mentor | 2026 | Acreditación de Formación Oficial | [Ver PDF](Certificados/Hacker-Mentor-Iniciando-Entrenamiento-Auditor-Interno-ISO-27001.pdf) |
-| **Curso Formación Complementaria Inglés Básico I** | Instituto Profesional IACC | 40 hrs | Acreditado Aprobación | [Ver PDF](Certificados/IACC-Curso-Electivo-Ingles-Basico-I.pdf) |
-| **Fundamentos de Hacking con Inteligencia Artificial** | 8dot8Academy | 21-04-2026 | `cert_t476m55b` | [Ver PDF](Certificados/certificate-of-completion-for-fundcia-fundamentos-de-hacking-con-inteligencia-artificial.pdf) |
-| **Fundamentos DPO (RGPD y Ley Nº 21.719 de Chile)** | 8dot8Academy | 21-04-2026 | `cert_sryfjngb` | [Ver PDF](Certificados/certificate-of-completion-for-fundatos-del-rol-del-delegado-de-proteccion-de-datos-dpo.pdf) |
-| **Ciberseguridad y Hacking Ético: Detección y Defensa** | BIG school | 6 hrs (10-04-2026) | Acreditado Romuald Fons / Mario Álvarez | [Ver PDF](Certificados/Certificado-Juan-Carlos-Araneda-Morales-gr0cs2on.pdf) |
-| **Certificado Alumno Regular (Ciberseguridad)** | Instituto Profesional IACC | Vigente 2026 | `6582657869689958401` | [Ver PDF](Certificados/CERTIFICADO%20ALUMNO%20REGULAR.pdf) |
-| **Técnicas de Ataque Ético (Ethical Hacking)** | Global Solution Consultores S.A. / SENCE | 16 hrs | `3E83099D-DCC8-4BAF-B7C5-E43A849E466F` | [Ver PDF](Certificados/T%C3%A9cnicas%20de%20Ataque%20Etico%20(Ethical%20Hacking).pdf) |
-| **Introducción a la Ciberseguridad** | Cisco Networking Academy | 11-03-2025 | Credencial Oficial Verificada (QR) | [Diploma (PDF)](Certificados/Introduccion%20a%20la%20Ciberseguridad%20Cisco.pdf) • [Credencial & Insignia (PDF)](Certificados/Cisco%20Certificate%20of%20Course%20Completion%20(Credential%20&%20Badge).pdf) |
-| **Fundamentos en Blue Team Ciberinteligencia, Forense y Resp.** | Diplomados en Ciberseguridad | 19-06-2026 | Acreditado Carlos Lobos de Medina | [Ver PDF](Certificados/Diplomado-Ciberseguridad-Fundamentos-Blue-Team.pdf) |
-| **Fundamentos de Análisis de Redes v.1** | Diplomados en Ciberseguridad | 15 hrs (19-06-2026) | 15 Créditos Ed. Profesional | [Ver PDF](Certificados/Diplomado-Ciberseguridad-Fundamentos-Analisis-de-Redes.pdf) |
-| **ISO/IEC 27001: Implementación & Gestión (Clases 1, 2 y 3)** | Hacker Mentor | 2026 | Insignias Digitales Verificadas | [Clase 1 (PDF)](Certificados/Hacker-Mentor-Insignia-1-Construyendo-la-Fortaleza-Digital.pdf) • [Clase 2 (PDF)](Certificados/Hacker-Mentor-Insignia-2-Mapa-de-los-Activos-Criticos.pdf) • [Clase 3 (PDF)](Certificados/Hacker-Mentor-Insignia-3-Cazador-de-Riesgos.pdf) |
-| **Técnicas de Adm. y Securitización de Servidores Linux** | IT Wall S.A. / SENCE | 100 hrs | `D71F6C79-E28C-4C58-843D-805E001CC85D` | [Ver PDF](Certificados/T%C3%A9cnicas%20De%20Administraci%C3%B3n%20Y%20Securitizaci%C3%B3n%20De%20Servidores%20Linux..pdf) |
-| **Administración de Servidores** | IT Wall S.A. / SENCE | 30 hrs | `5BB87423-B7D1-4D37-800F-88A8ECB7CC88` | [Ver PDF](Certificados/Administraci%C3%B3n%20De%20Servidores.pdf) |
-| **Técnicas de Programación en Lenguaje Java** | IT Wall S.A. / SENCE | 100 hrs | `D4509820-8160-40DA-A504-A067F807ADAD` | [Ver PDF](Certificados/Tecnicas%20De%20Programacion%20En%20Lenguaje%20Java.pdf) |
-| **Gestión de Comunicación y Resolución de Conflictos** | Capacitaciones Andres Rojas Farias / SENCE | 200 hrs | `CB0A97B5-3B19-4FB1-B9C7-104F3CD6F75F` | [Ver PDF](Certificados/Herramientas%20de%20gesti%C3%B3n%20de%20comunicaci%C3%B3n%20y%20resoluci%C3%B3n%20de%20conflictos.pdf) |
-| **Manejo de Excel en el Mundo del Trabajo** | E-Syste Capacitación S.A. / SENCE | 60 hrs | `5A71E468-FBC2-498A-BDC0-584DEABBFAF8` | [Ver PDF](Certificados/Manejo%20de%20Excel%20En%20El%20Mundo%20Del%20Trabajo.pdf) |
-| **Operación y Mantención de Equipos de TV Digital** | Sociedad de Adiestramiento Ocupacional / SENCE | 40 hrs | `49AF53CC-ABB2-44A1-8733-21771383D68D` | [Ver PDF](Certificados/Operaci%C3%B3n%20y%20Mantenci%C3%B3n%20de%20Equipos%20de%20Televisi%C3%B3n%20Digital.pdf) |
-| **Evaluación de Desempeño y Empoderamiento** | Capacitación Capital Humano S.A. / SENCE | 12 hrs | `0FDC1493-B799-4264-BB80-A6ED2A8D7CC2` | [Ver PDF](Certificados/EVALUACI%C3%93N%20DE%20DESEMPE%C3%91O%20Y%20EMPODERAMIENTO.pdf) |
-| **Técnicas para la Comunicación** | Comunicación y Desarrollo Integral / SENCE | 12 hrs | `78CE54EC-05B5-4B1F-9072-17D2DCA0F1AF` | [Ver PDF](Certificados/T%C3%A9cnicas%20Para%20La%20comunicaci%C3%B3n.pdf) |
-| **Administración de Bodega** | Capacitación Capital Humano S.A. / SENCE | 16 hrs | `D78D7310-BA40-4D83-8191-10CB003FB4CD` | [Ver PDF](Certificados/Administraci%C3%B3n%20De%20Bodega.pdf) |
-| **Técnicas de Venta** | Fundación de Capacitación Sofofa / SENCE | 12 hrs | `053A2F56-19F3-4051-B548-BC8162316450` | [Ver PDF](Certificados/T%C3%89CNICAS%20DE%20VENTA.pdf) |
+| **1er Ciclo de Charlas CTF Metaverso Talca** | CTF Metaverso Talca | 2026 | [`SecureHex`](https://earner.securehex.cl/verify/7e46d394-c7a9-4b0b-af52-84f5b2d1c6c7) | [Ver PDF](Certificados/Certificado-1er-Ciclo-Charlas-CTF-Metaverso-Talca.pdf) |
+| **Curso Formación Complementaria Inglés Básico I** | Instituto Profesional IACC | 40 hrs | `65826578696810009261` | [Ver PDF](Certificados/iacc-certificado-curso-ingles-basico-i.pdf) |
+| **Fundamentos de Hacking con Inteligencia Artificial** | 8.8 Academy | 21-04-2026 | `cert_t476m55b` | [Ver PDF](Certificados/fundcia-certificado-fundamentos-de-hacking-con-inteligencia-artifi.pdf) |
+| **Fundamentos DPO (RGPD y Ley Nº 21.719 de Chile)** | 8.8 Academy | 21-04-2026 | `cert_sryfjngb` | [Ver PDF](Certificados/certificate-of-completion-for-fundatos-del-rol-del-delegado-de-pro.pdf) |
+| **Curso de Hacking Ético: de 0 a Hackear Aplicaciones** | BIG school | 6 hrs (23-10-2026) | `f0eece4f53` | [Ver PDF](Certificados/bigschool-certificado-hacking-etico-aplicaciones-f0eece4f53.pdf) |
+| **Ciberseguridad y Hacking Ético: Detección y Defensa** | BIG school | 6 hrs (10-04-2026) | `gr0cs2on` | [Ver PDF](Certificados/certificado-gr0cs2on.pdf) |
+| **Certificado Alumno Regular (Ciberseguridad)** | Instituto Profesional IACC | Vigente 2026 | `6582657869689958401` | [Ver PDF](Certificados/iacc-certificado-alumno-regular.pdf) |
+| **Técnicas de Ataque Ético (Ethical Hacking)** | Global Solution Consultores S.A. / SENCE | 16 hrs | `3E83099D-DCC8-4BAF-B7C5-E43A849E466F` | [Ver PDF](Certificados/sence-certificado-tecnicas-ataque-etico.pdf) |
+| **Introducción a la Ciberseguridad** | Cisco Networking Academy | 11-03-2025 | [`Credly`](https://www.credly.com/badges/850e7253-4bcc-4544-98bc-944c615187ad) | [Diploma (PDF)](Certificados/cisco-networking-academy-certificado-introduccion-ciberseguridad.pdf) • [Credencial (PDF)](Certificados/cisco-certificado-completado-curso.pdf) |
+| **Fundamentos en Blue Team Ciberinteligencia, Forense y Resp.** | Diplomados en Ciberseguridad | 19-06-2026 | [`Credly`](https://www.credly.com/badges/2591a046-0360-4228-b451-71092fd143fe) | [Ver PDF](Certificados/academia-de-capacitacion-en-ciberseguridad-diploma-fundamentos-en-.pdf) |
+| **Fundamentos de Análisis de Redes v.1** | Diplomados en Ciberseguridad | 15 hrs (19-06-2026) | [`Credly`](https://www.credly.com/badges/11638cd5-e892-4aa4-8ff6-e3f1395b959c) | [Ver PDF](Certificados/academia-ciberseguridad-certificado-analisis-de-redes.pdf) |
+| **Técnicas de Adm. y Securitización de Servidores Linux** | IT Wall S.A. / SENCE | 100 hrs | `D71F6C79-E28C-4C58-843D-805E001CC85D` | [Ver PDF](Certificados/sence-certificado-tecnicas-administracion-linux.pdf) |
+| **Administración de Servidores** | IT Wall S.A. / SENCE | 30 hrs | `5BB87423-B7D1-4D37-800F-88A8ECB7CC88` | [Ver PDF](Certificados/sence-certificado-administracion-de-servidores.pdf) |
+| **Técnicas de Programación en Lenguaje Java** | IT Wall S.A. / SENCE | 100 hrs | `D4509820-8160-40DA-A504-A067F807ADAD` | [Ver PDF](Certificados/sence-certificado-franquia-java.pdf) |
+| **Gestión de Comunicación y Resolución de Conflictos** | Capacitaciones Andres Rojas Farias / SENCE | 200 hrs | `CB0A97B5-3B19-4FB1-B9C7-104F3CD6F75F` | [Ver PDF](Certificados/sence-certificado-herramientas-comunicacion-conflictos.pdf) |
+| **Manejo de Excel en el Mundo del Trabajo** | E-Syste Capacitación S.A. / SENCE | 60 hrs | `5A71E468-FBC2-498A-BDC0-584DEABBFAF8` | [Ver PDF](Certificados/sence-certificado-manjeo-excel.pdf) |
+| **Operación y Mantención de Equipos de TV Digital** | Sociedad de Adiestramiento Ocupacional / SENCE | 40 hrs | `49AF53CC-ABB2-44A1-8733-21771383D68D` | [Ver PDF](Certificados/sence-certificado-operacion-mantenimiento-television-digital.pdf) |
+| **Evaluación de Desempeño y Empoderamiento** | Capacitación Capital Humano S.A. / SENCE | 12 hrs | `0FDC1493-B799-4264-BB80-A6ED2A8D7CC2` | [Ver PDF](Certificados/sence-certificado-evaluacion-desempe-o-empoderamiento.pdf) |
+| **Técnicas para la Comunicación** | Comunicación y Desarrollo Integral / SENCE | 12 hrs | `78CE54EC-05B5-4B1F-9072-17D2DCA0F1AF` | [Ver PDF](Certificados/sence-certificado-tecnicas-comunicacion.pdf) |
+| **Administración de Bodega** | Capacitación Capital Humano S.A. / SENCE | 16 hrs | `D78D7310-BA40-4D83-8191-10CB003FB4CD` | [Ver PDF](Certificados/sence-certificado-franquia-administracion-de-bodega.pdf) |
+| **Técnicas de Venta** | Fundación de Capacitación Sofofa / SENCE | 12 hrs | `053A2F56-19F3-4051-B548-BC8162316450` | [Ver PDF](Certificados/sence-certificado-franquia-venta.pdf) |
 
 ### 🎖️ Insignias y Credenciales Digitales
 
@@ -193,97 +201,115 @@ Todas las certificaciones listadas a continuación cuentan con verificación ofi
 <table>
   <tr>
     <td align="center" width="25%">
-      <a href="Certificados/certiprof-certificado-auditor-interno-iso-27001-i27001ia.pdf">
+      <a href="Certificados/certificado-iso-27001-auditor-interno-i27001ia.pdf">
         <img src="Certificados/certiprof-insignia-auditor-interno-iso-27001-i27001ia.png" width="125" alt="Insignia Certified ISO 27001 Internal Auditor - I27001IA" /><br />
-        <b>CertiProf · Hacker Mentor</b><br />
+        <b>CertiProf</b><br />
         <sub>Certified ISO 27001 Internal Auditor (I27001IA™)</sub>
       </a>
     </td>
     <td align="center" width="25%">
-      <a href="Certificados/Cisco%20Certificate%20of%20Course%20Completion%20(Credential%20&%20Badge).pdf">
-        <img src="Certificados/introduction-to-cybersecurity.png" width="125" alt="Insignia Cisco Introduction to Cybersecurity" /><br />
+      <a href="https://openchapitas.org/credentials/fa100c90-1248-4635-8266-4859a64924d4">
+        <img src="Certificados/OpenChapitas/caido-proxy-web-bugscode-OC-FA100C90_tarjeta-ob3_07-12-2026_15-18.png" width="125" alt="Insignia Caido Proxy Web - BugsCode" /><br />
+        <b>BugsCode</b><br />
+        <sub>Caido Proxy Web · Nivel Gold (OC-FA100C90)</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://openchapitas.org/credentials/0914206a-8c9c-4908-8291-afe9246510e9">
+        <img src="Certificados/OpenChapitas/congreso-ot-latam-4-OC-0914206A_tarjeta-ob3_07-12-2026_15-18.png" width="125" alt="Insignia Congreso OT LATAM 4" /><br />
+        <b>OT Security LATAM</b><br />
+        <sub>Congreso OT LATAM 4 · 2 CPE (OC-0914206A)</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://openchapitas.org/credentials/c16e834b-7b78-4583-bf3b-4f6f10a13026">
+        <img src="Certificados/OpenChapitas/ii-congreso-academico-ia-latam-2026-OC-C16E834B_tarjeta-ob3_07-12-2026_15-18.png" width="125" alt="Insignia II Congreso Académico IA LATAM 2026" /><br />
+        <b>Comunidad IA LATAM</b><br />
+        <sub>II Congreso Académico IA 2026 (OC-C16E834B)</sub>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://openchapitas.org/credentials/6d67e893-8731-401b-9d17-bd3d03780087">
+        <img src="Certificados/OpenChapitas/introduccion-ia-datagram-OC-6D67E893_tarjeta-ob3_07-12-2026_15-18.png" width="125" alt="Insignia Introducción a la IA - Datagram" /><br />
+        <b>Datagram CiberAcademy</b><br />
+        <sub>Introducción a la IA (OC-6D67E893)</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://openchapitas.org/credentials/9f78b5cf-72ec-4f39-9286-7cc3b618d063">
+        <img src="Certificados/OpenChapitas/hacking-con-ia-hkai-105-OC-9F78B5CF_tarjeta-ob3_07-12-2026_15-18.png" width="125" alt="Insignia 8.8 Academy - Hacking con Inteligencia Artificial" /><br />
+        <b>8.8 Academy</b><br />
+        <sub>Hacking con IA · HKAI-105 (OC-9F78B5CF)</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://openchapitas.org/credentials/b63fac93-8cbf-415a-8df9-98a734e857e1">
+        <img src="Certificados/OpenChapitas/vibe-coding-seguro-fvcs-101-OC-B63FAC93_tarjeta-ob3_07-12-2026_15-18.png" width="125" alt="Insignia 8.8 Academy / IA LATAM - Vibe Coding Seguro" /><br />
+        <b>8.8 Academy · IA LATAM</b><br />
+        <sub>Vibe Coding Seguro · Nota 7.0 (OC-B63FAC93)</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://openchapitas.org/credentials/265a54b5-bd1c-4d62-83c7-cae9d5c65a04">
+        <img src="Certificados/OpenChapitas/1er-congreso-ia-latam-2026-OC-265A54B5_tarjeta-ob3_07-12-2026_15-18.png" width="125" alt="Insignia IA LATAM - 1er Congreso IA LATAM 2026" /><br />
+        <b>Comunidad IA LATAM</b><br />
+        <sub>1er Congreso IA LATAM 2026 (OC-265A54B5)</sub>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="Certificados/dojo-wosec-bootcamp-analista-soc-n2-certificado.pdf">
+        <img src="Certificados/dojo-wosec-bootcamp-analista-soc-n2-insignia.png" width="125" alt="Insignia Bootcamp Analista SOC N2" /><br />
+        <b>Comunidad DOJO · WoSEC</b><br />
+        <sub>Bootcamp Analista SOC (24 hrs)</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://credsverse.com/credentials/4602b8ec-6870-4f3d-8bad-97b3074d1b17">
+        <img src="Certificados/nicahackfest-2026-staff-insignia.png" width="125" alt="Insignia NicaHackFest 2026 Staff" /><br />
+        <b>NicaSecurity Community</b><br />
+        <sub>NicaHackFest 2026 · Staff Voluntario</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.credly.com/badges/850e7253-4bcc-4544-98bc-944c615187ad">
+        <img src="Certificados/cisco-certificado-introduccion-a-la-seguridad-cibernetica.png" width="125" alt="Insignia Cisco Introduction to Cybersecurity" /><br />
         <b>Cisco Networking Academy</b><br />
         <sub>Introduction to Cybersecurity</sub>
       </a>
     </td>
     <td align="center" width="25%">
-      <a href="Certificados/8dot8-diploma-hacking-con-ia.pdf">
-        <img src="Certificados/8dot8-insignia-hacking-con-ia.png" width="125" alt="Insignia 8.8 Academy - Hacking con Inteligencia Artificial" /><br />
-        <b>8.8 Academy</b><br />
-        <sub>Hacking con Inteligencia Artificial</sub>
-      </a>
-    </td>
-    <td align="center" width="25%">
-      <a href="Certificados/8dot8-ialatam-diploma-vibe-coding-seguro.pdf">
-        <img src="Certificados/8dot8-ialatam-insignia-vibe-coding-seguro.png" width="125" alt="Insignia 8.8 Academy / IA LATAM - Vibe Coding Seguro" /><br />
-        <b>8.8 Academy · IA LATAM</b><br />
-        <sub>Vibe Coding Seguro (Excelencia 7.0)</sub>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="Certificados/ialatam-diploma-1er-congreso-2026.pdf">
-        <img src="Certificados/ialatam-insignia-1er-congreso-2026.png" width="125" alt="Insignia IA LATAM - 1er Congreso IA LATAM 2026" /><br />
-        <b>Comunidad IA LATAM</b><br />
-        <sub>1er Congreso IA LATAM 2026</sub>
-      </a>
-    </td>
-    <td align="center" width="25%">
-      <a href="Certificados/insignia-workshop-dia-5-red-team-y-linux.png">
-        <img src="Certificados/insignia-workshop-dia-5-red-team-y-linux.png" width="125" alt="Insignia Workshop Día 5: Red Team y Linux" /><br />
+      <a href="https://www.credly.com/badges/4ec567c1-fc8a-44fd-bdcb-cfd107d121ca">
+        <img src="Certificados/acade-cap-ciberseguridad-insignia-participante-red-team-y-linux.png" width="125" alt="Insignia Workshop Día 5: Red Team y Linux" /><br />
         <b>Diplomado Ciberseguridad</b><br />
         <sub>Workshop Red Team y Linux</sub>
       </a>
     </td>
-    <td align="center" width="25%">
-      <a href="Certificados/Hacker-Mentor-Insignia-1-Construyendo-la-Fortaleza-Digital.pdf">
-        <img src="Certificados/Hacker-Mentor-Insignia-1-Construyendo-la-Fortaleza-Digital.png" width="125" alt="Insignia Hacker Mentor - Construyendo la Fortaleza Digital" /><br />
-        <b>Hacker Mentor — ISO 27001</b><br />
-        <sub>Clase 1: Fortaleza Digital</sub>
-      </a>
-    </td>
-    <td align="center" width="25%">
-      <a href="Certificados/Hacker-Mentor-Insignia-2-Mapa-de-los-Activos-Criticos.pdf">
-        <img src="Certificados/Hacker-Mentor-Insignia-2-Mapa-de-los-Activos-Criticos.png" width="125" alt="Insignia Hacker Mentor - Mapa de los Activos Críticos" /><br />
-        <b>Hacker Mentor — ISO 27001</b><br />
-        <sub>Clase 2: Activos Críticos</sub>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="Certificados/Hacker-Mentor-Insignia-3-Cazador-de-Riesgos.pdf">
-        <img src="Certificados/Hacker-Mentor-Insignia-3-Cazador-de-Riesgos.png" width="125" alt="Insignia Hacker Mentor - Cazador de Riesgos" /><br />
-        <b>Hacker Mentor — ISO 27001</b><br />
-        <sub>Clase 3: Cazador de Riesgos</sub>
-      </a>
-    </td>
-    <td align="center" width="25%"></td>
-    <td align="center" width="25%"></td>
-    <td align="center" width="25%"></td>
   </tr>
 </table>
 
 </div>
 
 ### 🚀 Otras Especializaciones y Talleres
-- **[Obsidian: Tu Segundo Cerebro con IA (PDF)](Certificados/holamundo-diploma-obsidian-segundo-cerebro-con-ia.pdf)** — *HolaMundo (holamundo.io)*
-- **[Workshop Día 5: Red Team y Linux (Insignia Oficial)](Certificados/insignia-workshop-dia-5-red-team-y-linux.png)** — *Cybersecurity Week 2026 / Diplomados en Ciberseguridad*
-- **[Fundamentos en Blue Team: Ciberinteligencia, Forense y Respuesta (PDF)](Certificados/Diplomado-Ciberseguridad-Fundamentos-Blue-Team.pdf)** — *Diplomados en Ciberseguridad*
-- **[Fundamentos de Análisis de Redes v.1 (PDF)](Certificados/Diplomado-Ciberseguridad-Fundamentos-Analisis-de-Redes.pdf)** — *Diplomados en Ciberseguridad (15 hrs)*
-- **Ciberseguridad con IA: Riesgos Reales y Prácticas de Defensa** — *Cámara Chilena de Inteligencia Artificial*
+- **[Obsidian: Tu Segundo Cerebro con IA (PDF)](Certificados/obsidian-tu-segundo-cerebro-con-ia.pdf)** — *HolaMundo (holamundo.io)*
+- **[Workshop Día 5: Red Team y Linux (Insignia Oficial)](Certificados/acade-cap-ciberseguridad-insignia-participante-red-team-y-linux.png)** — *Cybersecurity Week 2026 / Diplomados en Ciberseguridad*
+- **[Fundamentos en Blue Team: Ciberinteligencia, Forense y Respuesta (PDF)](Certificados/academia-de-capacitacion-en-ciberseguridad-diploma-fundamentos-en-.pdf)** — *Diplomados en Ciberseguridad*
+- **[Fundamentos de Análisis de Redes v.1 (PDF)](Certificados/academia-ciberseguridad-certificado-analisis-de-redes.pdf)** — *Diplomados en Ciberseguridad (15 hrs)*
+- **Ciberseguridad con IA: Riesgos Reales y Prácticas de Defensa** — *Cámara Chilena de Inteligencia Artificial* ([Verificar](https://earner.securehex.cl/verify/aaf99829-f1ea-44ee-bdc6-d2130c022763))
 - **[Gobernanza, Riesgo y Cumplimiento Aplicado a la IA v.1 (PDF)](Certificados/Diplomado-Ciberseguridad-Gobernanza-Riesgo-y-Cumplimiento-IA.pdf)** — *Diplomados en Ciberseguridad (90 hrs)*
 - **[Estándares de Ciberseguridad, Privacidad e IA v.1 (PDF)](Certificados/Diplomado-Ciberseguridad-Estandares-Privacidad-e-IA.pdf)** — *Diplomados en Ciberseguridad (15 hrs CPEs, Calificación 6.9)*
 - **[Primer Ejercicio Nacional de Ciberseguridad (PDF)](Certificados/Primer-Ejercicio-Nacional-de-Ciberseguridad.pdf)** — *Participación Oficial Acreditada*
 - **[1er Ciclo de Charlas CTF Metaverso Talca (PDF)](Certificados/Certificado-1er-Ciclo-Charlas-CTF-Metaverso-Talca.pdf)** — *Constancia Asistente CTF*
 - **Certificaciones Google / Coursera (Google Cybersecurity Certificate):**
-  - [Foundations of Cybersecurity (PDF)](Certificados/Google-Cybersecurity-Foundations-of-Cybersecurity.pdf) — Credencial Verificada [`ILP8K39Z84KU`](https://coursera.org/verify/ILP8K39Z84KU)
-  - [Play It Safe: Manage Security Risks (PDF)](Certificados/Google-Cybersecurity-Play-It-Safe-Manage-Security-Risks.pdf) — Credencial Verificada [`MZO453LGFF4R`](https://coursera.org/verify/MZO453LGFF4R)
-  - [Connect and Protect: Networks and Network Security (PDF)](Certificados/Google-Cybersecurity-Connect-and-Protect.pdf) — Credencial Verificada [`QX76OD61KJUN`](https://coursera.org/verify/QX76OD61KJUN)
-  - [Tools of the Trade: Linux and SQL (PDF)](Certificados/Google-Cybersecurity-Tools-of-the-Trade-Linux-and-SQL.pdf) — Credencial Verificada [`3N91VMLL06JE`](https://coursera.org/verify/3N91VMLL06JE)
-  - [Assets, Threats, and Vulnerabilities (PDF)](Certificados/Google-Cybersecurity-Assets-Threats-and-Vulnerabilities.pdf) — Credencial Verificada [`E0A944HNLGIX`](https://coursera.org/verify/E0A944HNLGIX)
-  - [Sound the Alarm: Detection and Response (PDF)](Certificados/Google-Cybersecurity-Sound-the-Alarm-Detection-and-Response.pdf) — Credencial Verificada [`KW3AWNZLZBTL`](https://coursera.org/verify/KW3AWNZLZBTL)
+  - [Foundations of Cybersecurity (PDF)](Certificados/google-certificado-seguridad-cibernetica.pdf) — Credencial Verificada [`ILP8K39Z84KU`](https://coursera.org/verify/ILP8K39Z84KU)
+  - [Play It Safe: Manage Security Risks (PDF)](Certificados/google-certificado-play-it-safe.pdf) — Credencial Verificada [`MZO453LGFF4R`](https://coursera.org/verify/MZO453LGFF4R)
+  - [Connect and Protect: Networks and Network Security (PDF)](Certificados/google-certificado-seguridad-redes.pdf) — Credencial Verificada [`QX76OD61KJUN`](https://coursera.org/verify/QX76OD61KJUN)
+  - [Tools of the Trade: Linux and SQL (PDF)](Certificados/google-certificado-seguridad-cyber.pdf) — Credencial Verificada [`3N91VMLL06JE`](https://coursera.org/verify/3N91VMLL06JE)
+  - [Assets, Threats, and Vulnerabilities (PDF)](Certificados/google-certificado-seguridad.pdf) — Credencial Verificada [`E0A944HNLGIX`](https://coursera.org/verify/E0A944HNLGIX)
+  - [Sound the Alarm: Detection and Response (PDF)](Certificados/google-certificado-cybersecurity-sound-the-alarm.pdf) — Credencial Verificada [`KW3AWNZLZBTL`](https://coursera.org/verify/KW3AWNZLZBTL)
 - **Armado y Reparación de PC** — *Fundación Padre Álvaro Lavín* (Práctica Laboral en VECTOR - Servicio Técnico Autorizado Compaq, Acer, HP).
 
 ---
@@ -292,12 +318,13 @@ Todas las certificaciones listadas a continuación cuentan con verificación ofi
 
 A continuación se detalla la documentación organizada en el repositorio para fácil acceso y consulta:
 
-### 📄 Currículum Vitae (CV) Actualizado (Versión 2026)
-- 🇨🇱 **Español:** [CV Juan Carlos Araneda 2026 (PDF)](CV%20-%20JUAN%20CARLOS%20ARANEDA%2026.pdf) • [Versión Noviembre 2026 (PDF)](CV%20-%20JUAN%20CARLOS%20ARANEDA%20NOVIEMBRE%2026.pdf)
-- 🇬🇧 **English:** [CV Juan Carlos Araneda 2026 - English (PDF)](CV%20-%20JUAN%20CARLOS%20ARANEDA%2026_EN.pdf)
+### 📄 Currículum Vitae Base (Markdown + Exportador Corporativo)
+- 🇨🇱 **Ciberseguridad & GRC (ES):** [CV_Ciberseguridad_GRC_ES.md](base/CV_Ciberseguridad_GRC_ES.md)
+- 🇨🇱 **Infraestructura & SysOps (ES):** [CV_Infraestructura_SysOps_ES.md](base/CV_Infraestructura_SysOps_ES.md)
+- 📦 **Respaldos Históricos PDF/DOCX:** [Carpeta bkp/](bkp/)
 
 ### 🎓 Carpeta de Certificados de Estudio
-- Acceso a la colección completa de acreditaciones: [Directorio Certificados/](Certificados/)
+- Acceso a la colección completa de acreditaciones: [Directorio Certificados/](Certificados/) • [OpenChapitas OB3/](Certificados/OpenChapitas/)
 
 ---
 
@@ -317,7 +344,7 @@ A continuación se detalla la documentación organizada en el repositorio para f
 ## 🌐 Idiomas
 
 - **Español:** Nativo.
-- **Inglés:** Intermedio (lectura técnica, documentación y comunicación profesional) — Acreditado mediante [Curso de Formación Complementaria Inglés Básico I (IACC)](Certificados/IACC-Curso-Electivo-Ingles-Basico-I.pdf).
+- **Inglés:** Intermedio (lectura técnica, documentación y comunicación profesional) — Acreditado mediante [Curso de Formación Complementaria Inglés Básico I (IACC)](Certificados/iacc-certificado-curso-ingles-basico-i.pdf).
 
 
 

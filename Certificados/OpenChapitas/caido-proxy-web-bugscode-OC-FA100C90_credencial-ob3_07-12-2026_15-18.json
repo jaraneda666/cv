@@ -1,0 +1,91 @@
+{
+  "id": "https://openchapitas.org/credentials/fa100c90-1248-4635-8266-4859a64924d4",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "proof": [
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-11-28T01:42:18Z",
+      "proofValue": "F-WLncUigGOuZskwT6wGdg997a_9aEHv8NAHG_-oUxp2SFTYJqup1NN_UwteIn4wURERpjFQ6oI42ofeY7SgAg",
+      "cryptosuite": "eddsa-jcs-2022",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-ed25519-v2"
+    },
+    {
+      "type": "DataIntegrityProof",
+      "created": "2026-11-28T01:42:18Z",
+      "proofValue": "MgnGPHlQQIday02ElYZskLQcOUHCTlg8r3qNdHbV4zWCnBEAWTotgTn6WocpJM_sFqWHbgK48yAfIZSj6osnIjuMcUfNWaP5V-4DC_xgVB1Bp2Xt_V7p5oxD4-UKFvEOLCsAnhFd6M_QuXawuYVgIWIYyCnfGGF_TNm_UFGodAQgUb_RReWSkILTAJPPEG2rL5kPkv_OuHIu3eCECtCv-Gv2QkLAAnm-Eb2MUc0-y0e_nmcoj_ND-nsVikQmJH-UMwYhd68jkHYZVayuuDecZXfxdLFxpOEXDSn2MSfdJBtcI-Cb1-QblXRAv-RITH3ZOUe_pT4Vw6k7GT3Hg91_Cr_xnOgjpU7u3NXw6YGMQzCuxkgX1HKvRBmcKR3j1-vywAynun0GChLA9UL1K7UceqWqP_NViqWxHphdEQa53ciN8aBUXuxAAtSq590CesVh-QKs5ndbRFFP3IbLbwl87ae2N5jnh6A9u-XYQPxachPIx_boxQHMuc8-Tcmj_9u4w2a_wVwtrEU1VO8YJfU3Es5346HP-D6AvjiKcsyx731dsaKmBto4xNdok3egdLzvtBKuk-QRiBklsxgW5bZkm6HY8jYtpaJhkHwv4S7jk2CEFb7cchdNc9qZRL32LaeAp82yhqs14bxVUQDVaDBKllw7abOjyVGOCUCX4C2DBCipJ-87F6RMrI8Oz7VFJ41LpkP2_6LqXSDl6LFysgmNl5fC4Ep1vqakyqA3En92XDO5OWma7Rwh7fqLU8TQRa35RcjI050jtEGX7RlVRKGedRAoawCkUOmCCLIR4PvpHqSnPselgyWTXSkUfTT-5wtnUtGkYfn3HnNfJ2ir8osV2DPBUCsPaE4t6arurvhkjBX63gxOcb8KT1w3-oBbRTZ78Cs25uKrVhZ3uTH4CzL-XmmPnhppbagc-BnbFsAOELiGrRJaTpB9pusgBOSQPbUVDuGeLmlJE2_TCuQlcrqqa5qUpiDw5iICFGWH_6_WUemvze1W4vDxCgv-DdvtlO3K5ii94HKpXisfXr97qmmF4ansJJIZaVi4WiBvFBDm5aZ7f3S4A6OmXu1yuGUCZ7nvv1DAj9U3yxto_yOqMSII-4LACdjBEaLoUw6OxMPZuw5uTLlpWovNOjf0KV-xP2BKOrr0cdDxESvGR7cDcpBsPoHDYV0byeOAux2H9CGh_O9YWvk4LYx1V_ESR2qA7WkvVq8mI7hhy06rrhh9AC-GFkswejOzi-o_0Ezry-93SL9aYg_uGhKsfJZPbEf54BgPkPq00o9cT0IpcTA1OpoYQooK0gEYga-QkvZ8Dbdh1nlcF82zFjBrwEmnRqY_mELAVLZklyI0DfSE94JE8CqyPrriGaGyA_2W2BixuBBwTriViBMBbrGOm5wJ77kri3kSwCATlq615AvHzVh6riwcwOxsVn46hp9l9k6YxHpzxURbvwrLZV8gK8evGSn4cfajLfVR3ngkB8HuZVFVp-LuhZbFCApT2F16hGz4QBjhSBicvcXizyg-OzoUbzuZyWbJ1cM5Zv-1BO34gqM0tN4F32ivsuFGKJhv_nNFpFTEiO9kdLPGFIlJd0M3F0HFoswvp8hRHQ2ylNAtKwacqYBFPnwNRSydMNHqy5hy5nl3425HAdEJWqxDLYzkXAVvGA6YrKbMMHVFCOrr_RFKobNuG0_EGiWg6zYnQ3sh1ilaVIt1ej94RgjP2b1t2NxKiRb4mQBR8doL0LqudfWxUwoyXu1vUEq9h7nk8xY1RgACP_sPAId7vQxH7sxc-nYIA0x05LzPIudmW0Abw1sVfhGdDNqgV288vuAmaOuujzySY22f7Or5eO89MkZHpTOkhBrgRmKjwZNDP1c6zoGV9QcUinQvs6NPWjqFkpiEf7Lbkw7vFqoUd66OzD-DxHHo7R6iRVnSenQBMbksCxESR5bvyq_pZE1JEsQeAYkqqdRUqKOFfH_sOuq7ldDD9cYARbDbTq3d2ZIi9vE80mOUPqVK6WT2r99KW2JhmNBMBeU4r1Oyh9TpoHIVXHc8HxqLLfLFpnQB8oKc2XswOp3qEViD52jKu0XGZbqYJ8vvo7C2NyrFaSkttbCV2aWXEilWbxE_fkaMVr8NUP860oVv1xMcBKQCzFBkUtDcarDHpYronvCyMwgPgtc8zdqdkuzsJ4XEWWoJgR3Ahhz5Un8gVpwG4mDDkeCwkVX4N8iBugtlCkcrxQFlspdUGGI_cE0yqc6B854uWprqbSTxkV4lKc4-4JPCvENcj43MD8vyIz8M71Y_ag1PwraMrVb4q5ogzDMfitI6L4BSIXYyzSfGPSfFX2BCSx8MpspR3Is-fxEUGJeCJ5o5weGSe6uIJTamQt_bUg659oQKanI9GbIBmOMJjePnBnxx_ZktqSrWn2bei-hnW3s6shki1rvbI6InIkSLhILhAnfjop5Mg0Xjz8oA7rvbX2jEOb8BUpGTJyGVSca2gnpMyyz666dLjmwkdMMQzxXWijxT1hoQgqns8Nrii-QOzRfXKIIrjPLYDLQDSMWImeIo1mO6a0DF23-Y56ayd-3ppsLAeMxpMxmIURDDunNrOtmcHKEtw_DH4wzigwu-WuXtO8BpxxSg0fDgXEeBnruQY4AtAbakRjxcFFdPtp8qJ2yLmjkk__CEE3U94ZnTkDJfeC-KkbmqEzPk-Udy61xgRNUA7vNFsztE0JRPL9iQv_vRSBxgjIV-Y3kxBz75-A8QZ3ltiJ4-TA2ytwjs1MgrAfwTXKG7Jp6VJW0B6Yob4q__KurExd9aOQ9AG52ObdsMpSpUMf7xyP5W3NfVoQiTvo2XXpl6IaSCaj3v5lohPuSczp9-1I9btCawA3hFghQybmylGs-KOpkcqX27ifn59i23iauCtV5rnS81Bl-SxDjAdXWoTDFObF7p4NTv3iAn2phs1Z_1aq-fp1Nd03rXf36PnyMcJTEJINWRMHmq5-neDD7ACP70ZOwicxfgYKoglzPKuLnXLdtBQ8VJ2XsK0ptUeIFS2UgJAW0wOu-_IFXG6P2Cz4b29nVdk5oqXpH9EQSepJb-2JsbRN97DrUsCLRq1BBIhYAWOLj31-gKm3zo20fULU8gba3iokoo8wEwXxtlt9RzUjFxlk3OmybRep0d8KrHVfJ_gg6X1vQqoVIWitcvDxAI5hkWDrFtS2jPbaNLVcaMvM4KIno2KCiKPLmVPrPXIU7PkU-ECTknB93da5fIxG81RCHbuSo7BgcTXJI9irJegh4ggwroqSQeOU4xNmY6dI1UCLpB9X8PYYTR7iEQBouou0hHWIJZot1G_Hb07F8cdtmBczzC7cV11jx5KJVMC-bTiWjUEmFCDzsLymBY6dvJSk553fvPzzrG264CxeaSK6x-NHaw6yPPtOp3bbDTFv-X0lIsx6wcAO6P6pNXpw-nRcz2pCvDlL7ddTOTp52k5yHR96V6lWgOg4rgBBixEm5MIVKZILsabMTgAtWY4iYEDV9u3DtDTB-jpL0bkLVPA55YLhdOrCtsU52z_QPG48th5gwUPWvNYH4ukrqvxRjNjLJ4A9Iz5yEjfDoknVFL19MrG1QwpB3g5O4AVmHjtX5dHO6j4Sh5opJs-f1UyB9NaceJE1YsfI3eCEJKNtNJNJZmdJs3yMVce_W0CNNFK19qhG1wygNH66lLGOaOH2QCHzsQfnZ31Y8CjP0O2foGZie2vfwz4ONv3z9Y8kEX_FdHeAmennYdW2jQL4pveENmDVEflqujJCTU6ipv05KGjxUMFji3haaVnCytiIRNJTUHt7oZHdEqrJxqTnWVqVoaKxpbMJSanmx-0mA2Kv3WlXmdryxneJQJVHRBAITRRmEjomDQ2gC-F7dTUEFeDg71zDZ1HM1aRlN_7Qdzl931kONUBGlgilD_JHsMRotfWVeFwGsiHWWyDF5aiqyzjtggyoWO8rMkF2uE1f4nghtFId1u5l1VqAyFicTO9-EdIk4nDUz-_ty5dqa6ZGqT5Wx1ZdApV1JC4IXnO9KPhHZVzTwsrfkAj9_KY975Mn-0g0LdfGLBTTTqcdRG0LULpYkdmE8WxcIXEqps67F7n_4subCNxxFs9-3k8Il7sdsrcac58L6urmWWrYLNphXGLQz0b_2cUdEwz98Xk9z735bm4-mPuJO058iPgwO_1NfOSLLYUB_pZ66jEcs4U-VivlZrz3Ym7iCfFBqSt9602noNLiJXjtrBiEq7IhpA8IUMFEZ3i9wLy9YS-Zvpw2WGnzsXGoSgiaPVCY7JyVUiQbdim9H1mVSsDoTQaSQz3-t26S2nJH9-h0JkkGqs4dTIZi8puxA85CkNHiY_f627ytoJHiR8gI2j-g83O0PHep4hMW9zdpGXtSg8WwAAAAAAAAAAAAAAAAAAAAAAAAAACREWGCAj",
+      "cryptosuite": "mldsa65-jcs-2025",
+      "proofPurpose": "assertionMethod",
+      "verificationMethod": "did:web:openchapitas.org#key-mldsa"
+    }
+  ],
+  "issuer": {
+    "id": "did:web:openchapitas.org",
+    "name": "BugsCode",
+    "type": [
+      "Profile"
+    ],
+    "image": "https://openchapitas.org/api/org/logo/d3c16712-ce6d-4946-9add-19def8fcb7a0.png?v=1"
+  },
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://openchapitas.org/contexts/oc-v1.json"
+  ],
+  "evidence": [
+    {
+      "name": "Período de aprobación",
+      "type": [
+        "Evidence"
+      ],
+      "narrative": "noviembre de 2026"
+    }
+  ],
+  "validFrom": "2026-11-28T01:42:18Z",
+  "credentialStatus": {
+    "id": "https://openchapitas.org/status/list-1#4361",
+    "type": "BitstringStatusListEntry",
+    "statusPurpose": "revocation",
+    "statusListIndex": "4361",
+    "statusListCredential": "https://openchapitas.org/status/list-1"
+  },
+  "credentialSubject": {
+    "id": "urn:uuid:52072f17-529c-453b-880a-9508350ae106",
+    "name": "Juan Carlos Araneda Morales",
+    "type": [
+      "AchievementSubject"
+    ],
+    "identifier": [
+      {
+        "salt": "8c54cbe12b26abae",
+        "type": "IdentityObject",
+        "hashed": true,
+        "identityHash": "sha256$ee93d6a9521bcc90c39f3215af30782ab0d3229bd647eb44dd05e1f64b3a34a9",
+        "identityType": "emailAddress"
+      }
+    ],
+    "achievement": {
+      "id": "https://openchapitas.org/achievements/BUGSCODE-CAIDO-PROXY-WEB-2026-11",
+      "tag": [],
+      "name": "Caido Proxy Web · Diploma de Aprobación",
+      "image": {
+        "id": "https://openchapitas.org/badges/bugscode-caido-proxy-web-2026-11.png",
+        "type": "Image"
+      },
+      "criteria": {
+        "narrative": "Haber aprobado el curso Caido Proxy Web según el registro académico de BugsCode."
+      },
+      "duration": "10 horas · 16 al 20 de noviembre de 2026",
+      "description": "BugsCode acredita la aprobación del curso Caido Proxy Web, impartido del 16 al 20 de noviembre de 2026, con una duración de 10 horas.",
+      "signatories": [
+        {
+          "name": "Camila Casas"
+        }
+      ],
+      "achievementType": "Diploma"
+    }
+  }
+}
